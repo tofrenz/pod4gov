@@ -1,0 +1,9 @@
+{{> head}}
+<main id="main" class="kern-container main">
+    {{#tag}}<h1 class="kern-heading-x-large">{{name}}</h1>{{/tag}}
+    <ul>
+    {{#each posts}}<li><a class="kern-link" href="{{url}}">{{title}}</a></li>{{/each}}
+    </ul>
+    {{> pagination}}
+</main>
+{{> footer}}

@@ -1,0 +1,15 @@
+    <footer class="site-footer">
+        <div class="kern-container">
+            {{#if menus.footerMenu}}<nav aria-label="Rechtliches" class="menu">{{> menu menus.footerMenu}}</nav>{{/if}}
+            <ul class="kern-list kern-list--horizontal">
+                {{#if @config.custom.mastodonUrl}}<li><a class="kern-link" href="{{@config.custom.mastodonUrl}}" rel="me noopener">Mastodon</a></li>{{/if}}
+                {{#if @config.custom.kofiUrl}}<li><a class="kern-link" href="{{@config.custom.kofiUrl}}" rel="noopener">Ko-fi</a></li>{{/if}}
+            </ul>
+            <p class="kern-body kern-body--small">pod4gov · Veröffentlicht unter EUPL-1.2 · Design: KERN-UX</p>
+            <p class="kern-body kern-body--small">Fotos: <a class="kern-link" href="https://pixabay.com/de/users/pic_panther-5693456/" rel="noopener">Pic_Panther</a> und <a class="kern-link" href="https://pixabay.com/de/users/kookay-2022003/" rel="noopener">Kookay</a> auf Pixabay (Pixabay-Lizenz)</p>
+        </div>
+    </footer>
+    {{{@footerCustomCode}}}
+    {{{publiiFooter}}}
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="{{@website.language}}" data-kern-theme="light">
+<head>
+    <meta charset="utf-8">
+    <meta name="color-scheme" content="light">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {{#if title}}<title>{{title}} – {{@website.name}}</title>{{else}}<title>{{@website.name}}</title>{{/if}}
+    {{metaDescription}}
+    {{metaRobots}}
+    {{{publiiHead}}}
+    {{canonicalLink}}
+    {{socialMetaTags}}
+    <link rel="stylesheet" href="{{@website.assetsUrl}}/css/kern.min.css">
+    <link rel="stylesheet" href="{{css "style.css"}}">
+    <script src="{{@website.assetsUrl}}/js/site.js" defer></script>
+    {{{@headCustomCode}}}
+</head>
+<body class="kern-body kern-light">
+    {{{@bodyCustomCode}}}
+    <a class="skip-link kern-link" href="#main">Zum Inhalt springen</a>
+    <div class="kern-kopfzeile-wrap">
+        <div class="kern-container">
+            <header class="site-header">
+                <a class="site-brand" href="{{@website.url}}">
+                    <img class="site-logo" src="{{@website.assetsUrl}}/images/logo.png" alt="pod4gov-Logo" width="56" height="56">
+                    <span class="site-brand__text">
+                        <span class="kern-title kern-title--large">{{@website.name}}</span>
+                        <span class="kern-body kern-body--small">Podcasts für die Verwaltung</span>
+                    </span>
+                </a>
+                <nav aria-label="Hauptnavigation" class="menu">
+                    <ul>
+                        <li><a class="kern-link" href="{{@website.url}}">Feeds</a></li>
+                        {{#each menus.mainMenu.items}}<li><a class="kern-link" href="{{menuUrl}}"{{#if target}} target="{{target}}"{{/if}}>{{label}}</a></li>{{/each}}
+                        {{#if @config.custom.mastodonUrl}}<li><a class="kern-link" href="{{@config.custom.mastodonUrl}}" rel="me noopener">Mastodon</a></li>{{/if}}
+                        {{#if @config.custom.kofiUrl}}<li><a class="kern-link" href="{{@config.custom.kofiUrl}}" rel="noopener">Ko-fi</a></li>{{/if}}
+                    </ul>
+                </nav>
+            </header>
+        </div>
+    </div>

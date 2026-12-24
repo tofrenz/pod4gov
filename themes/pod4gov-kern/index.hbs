@@ -1,0 +1,60 @@
+{{> head}}
+<section class="hero" style="background-image:url('{{@website.assetsUrl}}/images-pixabay/hero-mikrofon.jpg')" aria-labelledby="intro-h">
+    <div class="hero__shade">
+        <div class="kern-container hero__inner">
+            <p class="hero__kicker">Podcasts für die Verwaltung</p>
+            <h1 id="intro-h" class="hero__title">{{@config.custom.headline}}</h1>
+            <p class="hero__lead">{{@config.custom.intro}}</p>
+            <div class="hero__cta">
+                <a class="kern-btn kern-btn--primary" href="#feeds"><span class="kern-label">Feeds abonnieren</span></a>
+                <a class="kern-btn kern-btn--secondary" href="{{#each menus.mainMenu.items}}{{#if @first}}{{menuUrl}}{{/if}}{{/each}}"><span class="kern-label">Zur Podcast-Liste</span></a>
+            </div>
+        </div>
+    </div>
+</section>
+<svg class="wave" viewBox="0 0 1440 48" preserveAspectRatio="none" aria-hidden="true"><path d="M0 48V20C240 0 480 0 720 16s480 20 720 4v28z" fill="currentColor"/></svg>
+<div class="kern-container">
+    <ul class="stats">
+        <li><strong>{{@config.custom.statPodcasts}}</strong><span>Podcasts</span></li>
+        <li><strong>{{@config.custom.statCategories}}</strong><span>Kategorien</span></li>
+        <li><strong>2</strong><span>Feeds</span></li>
+        <li><strong>A–Z</strong><span>Register</span></li>
+    </ul>
+    {{#if @config.custom.notice}}<p class="kern-body notice" role="note">{{@config.custom.notice}}</p>{{/if}}
+</div>
+<section id="feeds" class="section section--tint" aria-labelledby="feeds-h">
+    <div class="kern-container">
+        <h2 id="feeds-h" class="kern-heading-large">Feeds abonnieren</h2>
+        <div class="feeds">
+            <div class="feed">
+                <img class="feed__icon" src="{{@website.assetsUrl}}/images/rss.svg" alt="" width="48" height="48">
+                <h3 class="kern-heading-medium">{{@config.custom.feedAllTitle}}</h3>
+                <p class="kern-body">{{@config.custom.feedAllText}}</p>
+                <p class="kern-body kern-body--small feed__url"><code>{{@config.custom.feedAllUrl}}</code></p>
+                <div class="feed__actions">
+                    <a class="kern-btn kern-btn--primary" href="{{@config.custom.feedAllUrl}}" rel="noopener"><span class="kern-label">Feed öffnen</span></a>
+                    <button type="button" class="kern-btn kern-btn--secondary" data-copy="{{@config.custom.feedAllUrl}}"><span class="kern-label">URL kopieren</span></button>
+                </div>
+            </div>
+            <div class="feed">
+                <img class="feed__icon" src="{{@website.assetsUrl}}/images/rss.svg" alt="" width="48" height="48">
+                <h3 class="kern-heading-medium">{{@config.custom.feedCurationTitle}}</h3>
+                <p class="kern-body">{{@config.custom.feedCurationText}}</p>
+                <p class="kern-body kern-body--small feed__url"><code>{{@config.custom.feedCurationUrl}}</code></p>
+                <div class="feed__actions">
+                    <a class="kern-btn kern-btn--primary" href="{{@config.custom.feedCurationUrl}}" rel="noopener"><span class="kern-label">Feed öffnen</span></a>
+                    <button type="button" class="kern-btn kern-btn--secondary" data-copy="{{@config.custom.feedCurationUrl}}"><span class="kern-label">URL kopieren</span></button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="band" aria-labelledby="band-h">
+    <div class="band__img" style="background-image:url('{{@website.assetsUrl}}/images-pixabay/rathaus-hannover.jpg')" role="img" aria-label="Neues Rathaus Hannover"></div>
+    <div class="band__text">
+        <h2 id="band-h" class="kern-heading-large">Alle Podcasts von A bis Z</h2>
+        <p class="kern-body">Name, Webseite, Feed und Kategorie – alphabetisch sortiert, mit Register und Kategorie-Filter.</p>
+        <p><a class="kern-link" href="{{#each menus.mainMenu.items}}{{#if @first}}{{menuUrl}}{{/if}}{{/each}}">Zur Podcast-Liste</a></p>
+    </div>
+</section>
+{{> footer}}

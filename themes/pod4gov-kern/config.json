@@ -1,0 +1,181 @@
+{
+  "name": "pod4gov-kern",
+  "version": "1.0.0",
+  "author": "Torsten Frenzel",
+  "authorUrl": "https://torsten-frenzel.de",
+  "license": "EUPL-1.2",
+  "demoUrl": "https://pod4gov.de",
+  "description": "Schlankes Publii-Theme auf Basis von KERN-UX für pod4gov: zwei Feeds zum Abonnieren und eine alphabetische Podcast-Liste.",
+  "renderer": {
+    "relatedPostsNumber": 0,
+    "renderRelatedPosts": false,
+    "renderSimilarPosts": false,
+    "renderPrevNextPosts": false,
+    "createContentStructure": true,
+    "createTagPages": true,
+    "createAuthorPages": true,
+    "createTagsList": false,
+    "createSearchPage": false,
+    "create404page": true,
+    "customHTML": {}
+  },
+  "menus": {
+    "mainMenu": {
+      "desc": "Link zur Podcast-Liste",
+      "name": "Hauptmenü",
+      "maxLevels": 1
+    },
+    "footerMenu": {
+      "desc": "Impressum, Datenschutz",
+      "name": "Fußmenü",
+      "maxLevels": 1
+    }
+  },
+  "supportedFeatures": {
+    "blockEditor": true,
+    "tagsList": false,
+    "tagPages": true,
+    "tagImages": false,
+    "authorPages": true,
+    "authorImages": false,
+    "searchPage": false,
+    "errorPage": true,
+    "customSharing": false,
+    "customSearch": false,
+    "customComments": false,
+    "embedConsents": false,
+    "pages": true,
+    "postsPage": false
+  },
+  "config": [
+    {
+      "name": "postsPerPage",
+      "label": "Posts per page",
+      "value": 10,
+      "type": "number"
+    },
+    {
+      "name": "tagsPostsPerPage",
+      "label": "Tags posts per page",
+      "value": 20,
+      "type": "number"
+    },
+    {
+      "name": "authorsPostsPerPage",
+      "label": "Authors posts per page",
+      "value": 20,
+      "type": "number"
+    },
+    {
+      "name": "excerptLength",
+      "label": "Excerpt length",
+      "value": 45,
+      "type": "number"
+    },
+    {
+      "name": "logo",
+      "label": "Website logo",
+      "value": "",
+      "type": "upload",
+      "upload": true
+    }
+  ],
+  "postConfig": [],
+  "pageConfig": [],
+  "tagConfig": [],
+  "authorConfig": [],
+  "customElements": [],
+  "customConfig": [
+    {
+      "name": "headline",
+      "label": "Startseiten-Überschrift",
+      "value": "Podcasts für die Verwaltung",
+      "type": "text",
+      "group": "Startseite"
+    },
+    {
+      "name": "intro",
+      "label": "Einleitungstext",
+      "value": "pod4gov bietet zwei Feeds zum Abonnieren in deinem Podcast-Player und eine Liste deutschsprachiger Podcasts aus und für die öffentliche Verwaltung.",
+      "type": "textarea",
+      "group": "Startseite"
+    },
+    {
+      "name": "notice",
+      "label": "Hinweis (optional)",
+      "value": "",
+      "type": "text",
+      "group": "Startseite"
+    },
+    {
+      "name": "feedAllTitle",
+      "label": "Feed 1: Titel",
+      "value": "Podcastsammlung abonnieren",
+      "type": "text",
+      "group": "Feed 1"
+    },
+    {
+      "name": "feedAllText",
+      "label": "Feed 1: Text",
+      "value": "Dieser Feed beinhaltet alle Podcasts dieses Verzeichnisses. Damit habt ihr immer die aktuellsten Folgen aller Verwaltungspodcasts in eurem bevorzugten Podcastplayer.",
+      "type": "textarea",
+      "group": "Feed 1"
+    },
+    {
+      "name": "feedAllUrl",
+      "label": "Feed 1: URL",
+      "value": "https://feeds.fyyd.de/tofrenz/collections/pod4gov-sammlung/feed.xml",
+      "type": "text",
+      "group": "Feed 1"
+    },
+    {
+      "name": "feedCurationTitle",
+      "label": "Feed 2: Titel",
+      "value": "Podcastkuration abonnieren",
+      "type": "text",
+      "group": "Feed 2"
+    },
+    {
+      "name": "feedCurationText",
+      "label": "Feed 2: Text",
+      "value": "Dieser Feed beinhaltet einzelne Episoden anderer Podcasts, in denen Themen rund um die Verwaltung besprochen werden.",
+      "type": "textarea",
+      "group": "Feed 2"
+    },
+    {
+      "name": "feedCurationUrl",
+      "label": "Feed 2: URL",
+      "value": "https://feeds.fyyd.de/tofrenz/pod4gov-kuration",
+      "type": "text",
+      "group": "Feed 2"
+    },
+    {
+      "name": "mastodonUrl",
+      "label": "Mastodon-URL",
+      "value": "https://troet.cafe/@pod4gov",
+      "type": "text",
+      "group": "Links"
+    },
+    {
+      "name": "kofiUrl",
+      "label": "Ko-fi-URL",
+      "value": "https://ko-fi.com/pod4gov",
+      "type": "text",
+      "group": "Links"
+    },
+    {
+      "name": "statPodcasts",
+      "label": "Kennzahl: Anzahl Podcasts",
+      "value": "105",
+      "type": "text",
+      "group": "Startseite"
+    },
+    {
+      "name": "statCategories",
+      "label": "Kennzahl: Anzahl Kategorien",
+      "value": "8",
+      "type": "text",
+      "group": "Startseite"
+    }
+  ]
+}
