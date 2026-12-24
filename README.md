@@ -25,11 +25,20 @@ Startseite mit Hero-Bild, Feed-Karten (inkl. „URL kopieren“) und Bildband.
 - Zusammengeführt bzw. entfernt: „WirKommunalen – nachgefragt“ (3 Einträge → 1, Kategorien vereint) und der Doppeleintrag „Im Podcast suchen Suchen D64 Podcast“ (identisch mit „D64 Podcast“).
 - Vier Einträge haben keinen Feed: Der Podcast zum Zensus 2022, Der Kommunen-Podcast, #TalkDahoam (Taufkirchen), Auslegungssache (c’t). 15 Einträge haben keine Webseite. In der Liste steht dann „–“.
 - Bei einigen Einträgen zeigt der „Feed“-Link auf die Webseite des Podcasts statt auf eine RSS-Adresse (u. a. 17 Ohm, Happy Lehrer, Hauptstadt – Das Briefing, Hauptsache was mit Politik, Jetzt mal unter uns!, Radio Dreyeckland). Das ist so aus der Originalseite übernommen.
-- Links wurden nicht auf Erreichbarkeit geprüft.
+- Links wurden am 24.12.2026 auf Erreichbarkeit geprüft: 15 waren nicht erreichbar und wurden bewusst unverändert gelassen, 8 http-Links wurden auf https umgestellt.
 
 ## Offene Punkte
 - Impressum/Datenschutz sind Platzhalter (keine Privatanschrift im öffentlichen Repo).
 - Theme wurde in Publii gerendert (Vorschau ohne Fehler: Startseite, Podcast-Liste mit 105 Einträgen, Menüs). Die optische Prüfung im Browser steht noch aus.
+
+## Verhältnis zum Projekt „pod4gov App“
+Diese Seite ist die Basis für das Projekt „pod4gov App“. Die Datenhaltung ist deshalb bewusst von der Darstellung getrennt:
+
+- **Quelle der Wahrheit:** `data/podcasts.json`. Jeder Eintrag ist eine Liste `[Name, Webseite, Feed-URL, Kategorie]`. Daraus erzeugt `data/build.py` die Tabelle `data/podcasts.csv` und den HTML-Block `content/podcast-liste.html`.
+- **Ergänzende Dateien:** `data/covers.json` (Name → Cover-URL aus dem Feed) und `data/ausgeblendet.json` (Einträge mit defektem Feed, zur Nachverfolgung erhalten).
+- **Für die App nutzbar:** `podcasts.json`/`podcasts.csv` für den Katalog, `covers.json` für Cover, die beiden Sammel-Feeds (Podcastsammlung, Podcastkuration) für das Abonnieren.
+- **Änderungen an den Daten** immer in `data/` vornehmen und `python3 data/build.py` ausführen. Die Liste in Publii nicht von Hand pflegen, sonst weichen Seite und App-Daten auseinander.
+- Die Korrekturen aus „pod4gov App: Ergebnis Schritt 1“ (24.12.2026) sind eingearbeitet, siehe oben.
 
 ## Lizenz
 EUPL-1.2 (siehe `LICENSE`). Drittkomponenten: KERN-UX (EUPL-1.2), Fira Sans (SIL OFL 1.1) – kompatibel.
