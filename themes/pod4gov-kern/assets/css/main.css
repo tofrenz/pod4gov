@@ -106,3 +106,24 @@ body{background:#fff;color:var(--ink)}
 .card__links{margin-top:auto;display:flex;gap:.5rem;flex-wrap:wrap;padding-top:.25rem}
 .card__link{display:inline-block;border:1px solid var(--purple);border-radius:.375rem;padding:.2rem .7rem;text-decoration:none;font-weight:700;font-size:.9rem;color:var(--purple)}
 .card__link:hover,.card__link:focus{background:var(--purple);color:#fff}
+
+/* Umschalter Hell/Dunkel */
+.theme-toggle{border:1px solid var(--purple);background:#fff;color:var(--purple);font:inherit;border-radius:2rem;padding:.2rem .9rem;cursor:pointer}
+.theme-toggle:hover,.theme-toggle:focus-visible{background:var(--purple);color:#fff}
+/* Dunkler Modus */
+html[data-kern-theme="dark"]{color-scheme:dark;--tint:#2e2342;--line:#43365e}
+html[data-kern-theme="dark"] body{background:#16101f;color:#f1ecf9}
+html[data-kern-theme="dark"] .kern-kopfzeile-wrap,html[data-kern-theme="dark"] .az,html[data-kern-theme="dark"] .chip,html[data-kern-theme="dark"] .view-toggle button,html[data-kern-theme="dark"] .feed,html[data-kern-theme="dark"] .card,html[data-kern-theme="dark"] .theme-toggle{background:#20182f}
+html[data-kern-theme="dark"] .site-brand,html[data-kern-theme="dark"] .site-brand *,html[data-kern-theme="dark"] .content,html[data-kern-theme="dark"] .content *,html[data-kern-theme="dark"] .podcast-table td,html[data-kern-theme="dark"] .podcast-table tbody th,html[data-kern-theme="dark"] .card__body,html[data-kern-theme="dark"] .card__title,html[data-kern-theme="dark"] .stats span,html[data-kern-theme="dark"] .feed h3,html[data-kern-theme="dark"] .feed p,html[data-kern-theme="dark"] .list-intro p{color:#f1ecf9}
+html[data-kern-theme="dark"] .podcast-table a,html[data-kern-theme="dark"] .content a,html[data-kern-theme="dark"] .menu a,html[data-kern-theme="dark"] .stats strong,html[data-kern-theme="dark"] .az a,html[data-kern-theme="dark"] .pill,html[data-kern-theme="dark"] .chip,html[data-kern-theme="dark"] .card__link,html[data-kern-theme="dark"] .view-toggle button,html[data-kern-theme="dark"] .theme-toggle,html[data-kern-theme="dark"] .card__img--empty{color:#d2bcf7}
+html[data-kern-theme="dark"] .chip,html[data-kern-theme="dark"] .card__link,html[data-kern-theme="dark"] .view-toggle,html[data-kern-theme="dark"] .view-toggle button+button,html[data-kern-theme="dark"] .theme-toggle{border-color:#d2bcf7}
+html[data-kern-theme="dark"] .chip[aria-pressed="true"],html[data-kern-theme="dark"] .view-toggle button[aria-pressed="true"],html[data-kern-theme="dark"] .az a:hover,html[data-kern-theme="dark"] .az a:focus,html[data-kern-theme="dark"] .card__link:hover,html[data-kern-theme="dark"] .card__link:focus,html[data-kern-theme="dark"] .theme-toggle:hover,html[data-kern-theme="dark"] .theme-toggle:focus-visible{background:#6a3fb0;color:#fff}
+html[data-kern-theme="dark"] .az span{color:#6f6288}
+html[data-kern-theme="dark"] .podcast-table tbody tr:not(.letter):nth-of-type(even){background:#1b1428}
+html[data-kern-theme="dark"] .podcast-table thead th{background:#4a2a78;color:#fff}
+html[data-kern-theme="dark"] .card__img--empty{background:linear-gradient(135deg,#2e2342,#3a2c57)}
+html[data-kern-theme="dark"] .wave{color:#16101f}
+html[data-kern-theme="dark"] .section--tint{background:#1b1428}
+html[data-kern-theme="dark"] .site-footer{background:#0d0915}
+html[data-kern-theme="dark"] .feed__url code{background:#2e2342;color:#f1ecf9}
+html[data-kern-theme="dark"] .skip-link{color:#1d1230}

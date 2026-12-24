@@ -2,7 +2,8 @@
 <html lang="{{@website.language}}" data-kern-theme="light">
 <head>
     <meta charset="utf-8">
-    <meta name="color-scheme" content="light">
+    <meta name="color-scheme" content="light dark">
+    <script>try{var t=localStorage.getItem("pod4gov-theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-kern-theme",t)}catch(e){}</script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     {{#if title}}<title>{{title}} – {{@website.name}}</title>{{else}}<title>{{@website.name}}</title>{{/if}}
     {{metaDescription}}
@@ -34,6 +35,7 @@
                         {{#each menus.mainMenu.items}}<li><a class="kern-link" href="{{menuUrl}}"{{#if target}} target="{{target}}"{{/if}}>{{label}}</a></li>{{/each}}
                         {{#if @config.custom.mastodonUrl}}<li><a class="kern-link" href="{{@config.custom.mastodonUrl}}" rel="me noopener">Mastodon</a></li>{{/if}}
                         {{#if @config.custom.kofiUrl}}<li><a class="kern-link" href="{{@config.custom.kofiUrl}}" rel="noopener">Ko-fi</a></li>{{/if}}
+                        <li><button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false">Dunkel</button></li>
                     </ul>
                 </nav>
             </header>

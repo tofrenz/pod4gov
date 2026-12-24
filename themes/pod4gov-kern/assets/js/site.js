@@ -1,5 +1,16 @@
 /* pod4gov KERN – EUPL-1.2 */
 (function(){
+  // Hell/Dunkel-Umschalter
+  var root=document.documentElement,tb=document.querySelector('[data-theme-toggle]');
+  function applyTheme(t,save){
+    root.setAttribute('data-kern-theme',t);
+    document.body.classList.toggle('kern-dark',t==='dark');
+    document.body.classList.toggle('kern-light',t!=='dark');
+    if(tb){tb.textContent=t==='dark'?'Hell':'Dunkel';tb.setAttribute('aria-pressed',t==='dark'?'true':'false');tb.setAttribute('aria-label',t==='dark'?'Zum hellen Modus wechseln':'Zum dunklen Modus wechseln')}
+    if(save){try{localStorage.setItem('pod4gov-theme',t)}catch(e){}}
+  }
+  applyTheme(root.getAttribute('data-kern-theme')==='dark'?'dark':'light',false);
+  if(tb)tb.addEventListener('click',function(){applyTheme(root.getAttribute('data-kern-theme')==='dark'?'light':'dark',true)});
   // Cover, die nicht laden, durch Platzhalter ersetzen
   document.addEventListener('error',function(ev){
     var i=ev.target;
