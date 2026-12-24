@@ -127,3 +127,10 @@ html[data-kern-theme="dark"] .section--tint{background:#1b1428}
 html[data-kern-theme="dark"] .site-footer{background:#0d0915}
 html[data-kern-theme="dark"] .feed__url code{background:#2e2342;color:#f1ecf9}
 html[data-kern-theme="dark"] .skip-link{color:#1d1230}
+/* Korrekturen dunkler Modus / dunkle Flächen */
+.hero .kern-btn--secondary,.hero .kern-btn--secondary *{color:#fff}
+html[data-kern-theme="dark"] .kern-heading-large,html[data-kern-theme="dark"] .kern-heading-medium,html[data-kern-theme="dark"] .kern-heading-small,html[data-kern-theme="dark"] .kern-title,html[data-kern-theme="dark"] h1,html[data-kern-theme="dark"] h2,html[data-kern-theme="dark"] h3,html[data-kern-theme="dark"] .kern-body,html[data-kern-theme="dark"] .section p{color:#f1ecf9}
+html[data-kern-theme="dark"] .hero .kern-btn--primary,html[data-kern-theme="dark"] .hero .kern-btn--primary *{color:#1d1230}
+html[data-kern-theme="dark"] .hero .kern-btn--secondary,html[data-kern-theme="dark"] .hero .kern-btn--secondary *,html[data-kern-theme="dark"] .band,html[data-kern-theme="dark"] .band *:not(.kern-link),html[data-kern-theme="dark"] .hero__title,html[data-kern-theme="dark"] .hero__lead{color:#fff}
+html[data-kern-theme="dark"] .band .kern-link,html[data-kern-theme="dark"] .hero__kicker{color:#dd9933}
+.hero .kern-btn--secondary,.hero .kern-btn--secondary .kern-label{color:#fff!important}
