@@ -1,0 +1,48 @@
+# pod4gov – Publii-Projekt
+
+Statische Neuauflage von [pod4gov.de](https://pod4gov.de) („Podcasts für die Verwaltung“) mit dem Static-CMS [Publii](https://getpublii.com) und einem Theme auf Basis von [KERN-UX](https://kern-ux.de). Die Seite bietet:
+
+1. **Startseite** mit den beiden Feeds „Podcastsammlung“ und „Podcastkuration“ (Feed-URLs bei fyyd, per Theme-Einstellung änderbar).
+2. **Seite „Podcast-Liste“**: alphabetisch sortierte Tabelle mit Name, Webseite, Feed und Kategorie (105 Einträge, Stand der Originalseite Oktober 2026), dazu A–Z-Register und Kategorie-Filter (kleines JavaScript, `assets/js/site.js`).
+
+Startseite mit Hero-Bild, Feed-Karten (inkl. „URL kopieren“) und Bildband.
+
+## Inhalt
+- `themes/pod4gov-kern/` – Publii-Theme (KERN-UX, `kern.min.css` + Fira Sans; `main.css` und `style.css` sind identisch, Publii liest beide)
+- `content/podcast-liste.html` – fertiger HTML-Block für die Seite „Podcast-Liste“
+- `content/` – Texte für Startseite, Impressum, Datenschutz
+- `data/podcasts.json` – Quelldaten; `data/build.py` erzeugt daraus `data/podcasts.csv` und `content/podcast-liste.html`
+
+## Einrichtung
+1. Publii → neue Seite, Sprache `de`, Name `pod4gov`, Beschreibung „Podcasts für die Verwaltung“.
+2. Ordner `themes/pod4gov-kern` in den Publii-Ordner `Documents/Publii/themes/` kopieren und Publii neu starten; danach unter *Site settings → Current theme* auswählen.
+3. Theme-Einstellungen prüfen (Texte, beide Feed-URLs, Mastodon, Ko-fi).
+4. Neue Seite „Podcast-Liste“ anlegen, im Editor in die HTML-Ansicht (Quellcode) wechseln und den Inhalt von `content/podcast-liste.html` einfügen.
+5. Menüs: „Hauptmenü“ mit Link auf die Podcast-Liste, „Fußmenü“ mit Impressum und Datenschutz (Texte siehe `content/`).
+6. Deployment per GitHub Pages.
+
+## Hinweise zu den Daten
+- Zusammengeführt bzw. entfernt: „WirKommunalen – nachgefragt“ (3 Einträge → 1, Kategorien vereint) und der Doppeleintrag „Im Podcast suchen Suchen D64 Podcast“ (identisch mit „D64 Podcast“).
+- Vier Einträge haben keinen Feed: Der Podcast zum Zensus 2022, Der Kommunen-Podcast, #TalkDahoam (Taufkirchen), Auslegungssache (c’t). 15 Einträge haben keine Webseite. In der Liste steht dann „–“.
+- Bei einigen Einträgen zeigt der „Feed“-Link auf die Webseite des Podcasts statt auf eine RSS-Adresse (u. a. 17 Ohm, Happy Lehrer, Hauptstadt – Das Briefing, Hauptsache was mit Politik, Jetzt mal unter uns!, Radio Dreyeckland). Das ist so aus der Originalseite übernommen.
+- Links wurden nicht auf Erreichbarkeit geprüft.
+
+## Offene Punkte
+- Impressum/Datenschutz sind Platzhalter (keine Privatanschrift im öffentlichen Repo).
+- Theme wurde in Publii gerendert (Vorschau ohne Fehler: Startseite, Podcast-Liste mit 105 Einträgen, Menüs). Die optische Prüfung im Browser steht noch aus.
+
+## Lizenz
+EUPL-1.2 (siehe `LICENSE`). Drittkomponenten: KERN-UX (EUPL-1.2), Fira Sans (SIL OFL 1.1) – kompatibel.
+
+### Ausnahme: Pixabay-Bilder
+Die Fotos in `themes/pod4gov-kern/assets/images-pixabay/` stehen **nicht** unter der EUPL-1.2, sondern unter der [Pixabay-Lizenz](https://pixabay.com/de/service/license-summary/):
+- `hero-mikrofon.jpg` – Pic_Panther, Pixabay (ID 6799304)
+- `rathaus-hannover.jpg` – Kookay, Pixabay (ID 4152279)
+
+Die Pixabay-Lizenz erlaubt freie Nutzung, aber keinen Weiterverkauf unverändert und keine Aufnahme in eigene Foto-Sammlungen. Wer die Bilder nicht verwenden möchte, ersetzt sie durch eigene Dateien gleichen Namens. Logo und Icons (`assets/images/*.svg`) sind eigene Arbeiten unter EUPL-1.2.
+
+## Korrekturen (24.12.2026)
+Aus dem Prüfbericht „pod4gov App: Ergebnis Schritt 1“ übernommen: 12 Feed-Adressen korrigiert bzw. ergänzt, „Der Podcast zum Zensus 2022“ durch „StatGespräch“ (destatis.de) ersetzt, 9 Einträge mit defektem Feed ausgeblendet (`data/ausgeblendet.json`, nicht in der Liste, aber zur Nachverfolgung erhalten).
+
+## Kartenansicht und Cover
+Die Podcast-Liste bietet neben der Tabelle eine Kartenansicht. Die Cover werden **live** vom Server des jeweiligen Podcasts geladen (Cover-URL aus dem Feed, hinterlegt in `data/covers.json`, 78 von 105 Podcasts; ohne Cover erscheint ein Platzhalter mit Anfangsbuchstaben). Die Bilder liegen nicht im Repository, sie gehören den jeweiligen Podcast-Machern und stehen nicht unter der EUPL-1.2. Beim Laden der Kartenansicht werden die Bilder direkt von den Servern der Podcasts abgerufen (Bilder werden erst geladen, wenn „Karten“ gewählt wird; Referrer wird nicht übertragen). Datenschutzerklärung entsprechend ergänzen.
