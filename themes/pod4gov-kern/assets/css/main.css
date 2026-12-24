@@ -98,7 +98,7 @@ body{background:#fff;color:var(--ink)}
 .cards{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fill,minmax(13rem,1fr))}
 .card-letter{grid-column:1/-1;background:var(--amber);color:var(--ink);font-size:1.25rem;font-weight:700;padding:.35rem .75rem;border-radius:.25rem;scroll-margin-top:4rem}
 .card{background:#fff;border:1px solid var(--line);border-radius:.5rem;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 0 var(--line)}
-.card__img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;background:var(--tint)}
+.card__img{display:block;width:100%;aspect-ratio:1/1;object-fit:contain;object-position:center center;margin:0 auto;background:var(--tint)}
 .card__img--empty{display:flex;align-items:center;justify-content:center;font-size:4rem;font-weight:700;color:var(--purple);background:linear-gradient(135deg,var(--tint),#e4d9f3)}
 .card__body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;color:var(--ink)}
 .card__title{margin:0;font-size:1.05rem;line-height:1.25;color:var(--ink)}
