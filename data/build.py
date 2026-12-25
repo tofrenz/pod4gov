@@ -104,6 +104,8 @@ def cover(e):
     ini = re.sub(r"[^0-9A-Za-zÄÖÜäöü]", "", e["name"])[:1].upper() or "#"
     return '<div class="card__img card__img--empty" aria-hidden="true">%s</div>' % html.escape(ini)
 
+# Karten mit orangenem Rahmen (Klasse is-highlight)
+HERVORGEHOBEN = {"eGovernment Podcast"}
 out += ['<div class="view view-cards hidden">', '<ul class="cards">']
 cur = None
 for e in items:
@@ -115,7 +117,7 @@ for e in items:
     if e["web"]: links.append('<a class="card__link" href="%s" rel="noopener">Webseite</a>' % html.escape(e["web"], quote=True))
     if e["feed"]: links.append('<a class="card__link" href="%s" rel="noopener">Feed</a>' % html.escape(e["feed"], quote=True))
     out.append('<li class="card%s" data-cats="%s">%s<span class="card__ribbon" aria-hidden="true">pausiert</span><div class="card__body"><h3 class="card__title">%s</h3><p class="card__pills">%s</p><p class="card__ep">Letzte Episode: %s</p><p class="card__links">%s</p></div></li>' % (
-        " is-paused" if paused(e) else "", " ".join(slug(c) for c in e["cats"]), cover(e), html.escape(e["name"]), pills, episode_time(e), " ".join(links)))
+        (" is-paused" if paused(e) else "") + (" is-highlight" if e["name"] in HERVORGEHOBEN else ""), " ".join(slug(c) for c in e["cats"]), cover(e), html.escape(e["name"]), pills, episode_time(e), " ".join(links)))
 out += ["</ul>", "</div>"]
 (base.parent / "content" / "podcast-liste.html").write_text("\n".join(out) + "\n", encoding="utf-8")
 print(len(items), "Einträge,", len(allcats), "Kategorien, Buchstaben:", "".join(letters))
