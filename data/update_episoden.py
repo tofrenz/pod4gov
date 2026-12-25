@@ -16,7 +16,7 @@ rows = list(csv.reader((base / "podcasts.csv").open(encoding="utf-8"), delimiter
 
 def latest(url):
     req = urllib.request.Request(url, headers={"User-Agent": "pod4gov-update/1.0"})
-    text = urllib.request.urlopen(req, timeout=15).read(2_000_000).decode("utf-8", "replace")
+    text = urllib.request.urlopen(req, timeout=30).read(30_000_000).decode("utf-8", "replace")
     first = re.search(r"<(item|entry)[\s>]", text)
     text = text[first.start():] if first else text
     dates = []
