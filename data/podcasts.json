@@ -84,12 +84,6 @@
   "Schule"
  ],
  [
-  "Der Kommunen-Podcast",
-  "",
-  "https://kommunenpodcast.podigee.io/feed/mp3",
-  "von Institutionen"
- ],
- [
   "Der pOTTcast vom OTT Hamburg - Verwaltung weiter denken",
   "https://anchor.fm/claudia-lke",
   "https://anchor.fm/s/c8887660/podcast/rss",
@@ -97,7 +91,7 @@
  ],
  [
   "Die Drese",
-  "",
+  "https://die-drese.podigee.io/",
   "https://die-drese.podigee.io/feed/mp3",
   "aus der Verwaltung"
  ],
@@ -241,7 +235,7 @@
  ],
  [
   "Kleinstadtniveau - Social Media für Verwaltungen",
-  "",
+  "https://www.amtshelden.de/amtshelden-kleinstadtniveau-podcast/",
   "https://anchor.fm/s/7ebc5858/podcast/rss",
   "Privatwirtschaft"
  ],
@@ -289,7 +283,7 @@
  ],
  [
   "Lebensgeschichten der Digitalisierung",
-  "",
+  "https://aschaffenburgzweinull.stadtarchiv-digital.de/lebensgeschichten-der-digitalisierung-10-geschichte-der-digitalisierung/",
   "https://u422ee.podcaster.de/lebensgeschichten-der-digitalisierung.rss",
   "aus der Verwaltung"
  ],
@@ -340,12 +334,6 @@
   "https://www.rosalux.de/luxlocal",
   "https://luxlocal.podigee.io/feed/mp3",
   "Politik"
- ],
- [
-  "Militärseelsorge im Gespräch",
-  "",
-  "https://feeds.buzzsprout.com/1223987.rss",
-  "Bundeswehr"
  ],
  [
   "Mit Essen spielt man nicht.",
@@ -408,14 +396,8 @@
   "Schule"
  ],
  [
-  "Pickpod - (k)ein Bundeswehrpodcast",
-  "",
-  "https://anchor.fm/s/8ea06cdc/podcast/rss",
-  "aus der Zivilgesellschaft, Bundeswehr"
- ],
- [
   "PinG-Podcast \"Follow the Rechtsstaat\"",
-  "",
+  "https://ping.podigee.io/",
   "https://ping.podigee.io/feed/mp3",
   "aus der Zivilgesellschaft"
  ],
@@ -427,15 +409,9 @@
  ],
  [
   "Proud to Be Public Sector",
-  "",
+  "https://www.podcast.de/podcast/3172709/proud-to-be-public-sector",
   "https://anchor.fm/s/d8a98700/podcast/rss",
   "aus der Verwaltung, aus der Zivilgesellschaft"
- ],
- [
-  "Radio Cölbe",
-  "",
-  "https://anchor.fm/s/28fd5818/podcast/rss",
-  "Politik"
  ],
  [
   "Radio Dreyeckland",
@@ -474,12 +450,6 @@
   "von Institutionen"
  ],
  [
-  "Stadt Shift - Die Verwaltung der Zukunft",
-  "",
-  "https://feeds.soundcloud.com/users/soundcloud:users:776423113/sounds.rss",
-  "Privatwirtschaft"
- ],
- [
   "Stadt. Land. Aar. - Der Taunusstein Podcast",
   "https://n259ro.podcaster.de/",
   "https://n259ro.podcaster.de/stadt-taunusstein.rss",
@@ -499,7 +469,7 @@
  ],
  [
   "#TalkDahoam - der Podcast für die Gemeinde Taufkirchen (Vils)",
-  "",
+  "https://www.taufkirchen.de/podcast",
   "https://btvtl1.podcaster.de/TalkDahoam.rss",
   "aus der Verwaltung"
  ],
@@ -529,7 +499,7 @@
  ],
  [
   "UNBÜROKRATISCH",
-  "",
+  "https://www.egovernment.de/podcast/",
   "https://feeds.captivate.fm/unbuerokratisch/",
   "von einem Medium"
  ],
