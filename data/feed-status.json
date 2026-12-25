@@ -1,0 +1,461 @@
+{
+ "letzte_pruefung": "2026-12-25",
+ "feeds": {
+  "111 Kilometer Akten. Der offizielle Podcast des Stasi-Unterlagen-Archivs": {
+   "feed": "https://anchor.fm/s/19f6b7c4/podcast/rss",
+   "status": "ok"
+  },
+  "17 Ohm": {
+   "feed": "https://17ohm.bos-bamberg.de/feed/m4a/",
+   "status": "ok"
+  },
+  "Auf eine weiß-blaue Tasse": {
+   "feed": "https://bayern.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "Augsburg direkt – Der Podcast der Stadt Augsburg": {
+   "feed": "https://feeds.simplecast.com/W_zUfNw_",
+   "status": "ok"
+  },
+  "Aus Regierungskreisen - Der Podcast der Bundesregierung": {
+   "feed": "https://meinpodcast.de/aus-regierungskreisen/feed/",
+   "status": "ok"
+  },
+  "Auslegungssache – der c't-Datenschutz-Podcast": {
+   "feed": "https://ct-auslegungssache.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "Behörden Spiegel": {
+   "feed": "https://www.behoerden-spiegel.de/feed/mp3/",
+   "status": "ok"
+  },
+  "Bildung WERTschätzen!": {
+   "feed": "https://letscast.fm/podcasts/bildung-wertschaetzen-9d9a4300/feed",
+   "status": "ok"
+  },
+  "Bildungsblick": {
+   "feed": "https://bildungsblick.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "Bildungstaxi": {
+   "feed": "https://bildungstaxi.de/feed/mp3/",
+   "status": "ok"
+  },
+  "Bin zuständig! Der Verwaltungspodcast der Hochschule Meißen": {
+   "feed": "https://gesellschaft.podcaster.de/4transfer.rss",
+   "status": "ok"
+  },
+  "BordFunk - Der (militärische) Podcast": {
+   "feed": "https://anchor.fm/s/f893981c/podcast/rss",
+   "status": "ok"
+  },
+  "Bundestalk - Der Politik-Podcast der taz": {
+   "feed": "https://taz-bundestalk.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "City-Transformer mit Franz-Reinhard Habbel und Michael Lobeck": {
+   "feed": "https://citytransformers.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "D64 Podcast": {
+   "feed": "https://podcast.d-64.org/feed/m4a/",
+   "status": "ok"
+  },
+  "Der Friedberg Podcast": {
+   "feed": "https://anchor.fm/s/f3e6172c/podcast/rss",
+   "status": "ok"
+  },
+  "Der Grundschulverband e. V.": {
+   "feed": "https://letscast.fm/podcasts/der-grundschulverband-e-v-ec176cc2/feed",
+   "status": "ok"
+  },
+  "Der pOTTcast vom OTT Hamburg - Verwaltung weiter denken": {
+   "feed": "https://anchor.fm/s/c8887660/podcast/rss",
+   "status": "ok"
+  },
+  "Der SIDpodcast": {
+   "feed": "https://digitale-stadtwerke.de/feed/mp3",
+   "status": "ok"
+  },
+  "Der Taunusstein Podcast": {
+   "feed": "https://n259ro.podcaster.de/stadt-taunusstein.rss",
+   "status": "ok"
+  },
+  "Die Drese": {
+   "feed": "https://die-drese.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "Die Lage in Karlsruhe | Politik-Podcast aus dem Gemeinderat": {
+   "feed": "https://letscast.fm/podcasts/die-lage-in-karlsruhe-politik-podcast-aus-dem-gemeinderat-5761f43e/feed",
+   "status": "ok"
+  },
+  "Die Lage international mit Christian Mölling": {
+   "feed": "https://rss.art19.com/ukraine-die-lage-mit-carlo-masala",
+   "status": "ok"
+  },
+  "DienstTag - Menschen, die Staat machen": {
+   "feed": "https://cdn.julephosting.de/podcasts/681-diensttag-menschen-die-staat-machen/feed.rss",
+   "status": "ok"
+  },
+  "Digital Kompass": {
+   "feed": "https://letscast.fm/podcasts/digital-kompass-27c3c89b/feed",
+   "status": "ok"
+  },
+  "Digitalisierung erfolgreich gestalten": {
+   "feed": "https://andreclaassen.de/podcast/digital/index.xml",
+   "status": "ok"
+  },
+  "DNEWS24": {
+   "feed": "https://anchor.fm/s/17043320/podcast/rss",
+   "status": "ok"
+  },
+  "Doppelstunde": {
+   "feed": "https://letscast.fm/podcasts/doppelstunde-30e8d02d/feed",
+   "status": "ok"
+  },
+  "eGovernment Podcast": {
+   "feed": "https://egovernment-podcast.com/feed/mp3/",
+   "status": "ok"
+  },
+  "Einmischen! Politik Podcast": {
+   "feed": "https://podcaste97de5.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "Energie für Land und Leute": {
+   "feed": "https://hansewerk.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "Funkdisziplin – der Bundespolizei-Podcast": {
+   "feed": "https://funkdisziplin.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "Funkkreis - Podcast der Bundeswehr": {
+   "feed": "https://mdswqr.podcaster.de/Funkkreis-Podcast-der-Bundeswehr.rss",
+   "status": "ok"
+  },
+  "Ganz offen gesagt": {
+   "feed": "https://feeds.simplecast.com/yQ_1nS47",
+   "status": "ok"
+  },
+  "Geschichten mit Zukunft": {
+   "feed": "https://wirtschaftsfoerderungluebeck.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "GovCast": {
+   "feed": "https://feeds.buzzsprout.com/2279787.rss",
+   "status": "ok"
+  },
+  "Govtech Podcast": {
+   "feed": "https://anchor.fm/s/2e1c52a4/podcast/rss",
+   "status": "ok"
+  },
+  "Grossbeeren Inside": {
+   "feed": "https://anchor.fm/s/312e72b0/podcast/rss",
+   "status": "ok"
+  },
+  "Happy Lehrer": {
+   "feed": "https://happy-lehrer.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "Hauptsache was mit Politik": {
+   "feed": "https://anchor.fm/s/117ac4230/podcast/rss",
+   "status": "ok"
+  },
+  "Hauptstadt - Das Briefing": {
+   "feed": "https://access.acast.com/rss/hauptstadt-der-podcast",
+   "status": "ok"
+  },
+  "IM EINSATZ – Der Podcast für den Katastrophenschutz": {
+   "feed": "https://2jxqpe.podcaster.de/imeinsatz.rss",
+   "status": "ok"
+  },
+  "Im Krisenmodus": {
+   "feed": "https://cdn.julephosting.de/podcasts/569-so-fuhlt-sich-krieg-an/feed.rss",
+   "status": "ok"
+  },
+  "Innovation leben": {
+   "feed": "https://bayern-innovativ.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "Jetzt mal unter uns!": {
+   "feed": "https://zfk-podcast-jetzt-mal-unter-uns.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "Justitias Töchter. Der Podcast zu feministischer Rechtspolitik": {
+   "feed": "https://justitias-toechter.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "Kann der Elefant tanzen?": {
+   "feed": "https://anchor.fm/s/114fc4080/podcast/rss",
+   "status": "ok"
+  },
+  "Killed in Action - Der Fall von Kabul": {
+   "feed": "https://www.ndr.de/podcast/podcast4574.xml",
+   "status": "ok"
+  },
+  "Kleinstadtniveau - Behördenkommunikation in 2026": {
+   "feed": "https://anchor.fm/s/7ebc5858/podcast/rss",
+   "status": "ok"
+  },
+  "KOMMUNAL - Der Podcast für Kommunalpolitiker": {
+   "feed": "https://kommunal.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "kommunal-konkret": {
+   "feed": "https://feeds.soundcloud.com/users/soundcloud:users:843192487/sounds.rss",
+   "status": "ok"
+  },
+  "Kommunale Digitalisierung": {
+   "feed": "https://vnoh65.podcaster.de/KommunaleDigitalisierung.rss",
+   "status": "ok"
+  },
+  "Kommunalpolitik verstehen": {
+   "feed": "https://letscast.fm/podcasts/kommunalpolitik-verstehen-860ef335/feed",
+   "status": "ok"
+  },
+  "kreuznachgehört": {
+   "feed": "https://kreuznachgehoert.de/feed/mp3/",
+   "status": "ok"
+  },
+  "Laufteam Bundeswehr und Reservisten": {
+   "feed": "https://letscast.fm/podcasts/laufteam-bundeswehr-und-reservisten-bc10873e/feed",
+   "status": "ok"
+  },
+  "Lebensgeschichten der Digitalisierung": {
+   "feed": "https://u422ee.podcaster.de/lebensgeschichten-der-digitalisierung.rss",
+   "status": "ok"
+  },
+  "Lehrer-Talk": {
+   "feed": "https://lehrer-talk.de/feed/mp3/",
+   "status": "ok"
+  },
+  "Lehreranstalt": {
+   "feed": "https://feeds.castos.com/3g90x",
+   "status": "ok"
+  },
+  "Lehrergeflüster": {
+   "feed": "https://o22its.podcaster.de/lehrergefluester.rss",
+   "status": "ok"
+  },
+  "Leipzigfach nachgefragt – Der Karrierepodcast der Stadt Leipzig": {
+   "feed": "https://cdn.stationista.com/feeds/leipzigfach-nachgefragt-der-karrierepodcast-der-stadt-leipzig",
+   "status": "ok"
+  },
+  "Let´s Staat - Inspirationen aus dem Staatsapparat": {
+   "feed": "https://letsstaat.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "Locker Lehrer! Der positive Lehrkraftpodcast": {
+   "feed": "https://lockerlehrer.libsyn.com/rss",
+   "status": "ok"
+  },
+  "Logbuch:Netzpolitik": {
+   "feed": "https://feeds.metaebene.me/lnp/m4a",
+   "status": "ok"
+  },
+  "Louis Tactical Grounds": {
+   "feed": "https://letscast.fm/podcasts/louis-tactical-grounds-db72626e/feed",
+   "status": "ok"
+  },
+  "Ludwigshafen, schon gehört?": {
+   "feed": "https://stadtlu.podcaster.de/ludwigshafen-schon-gehoert.rss",
+   "status": "ok"
+  },
+  "LUX.local - Der Kommunalpodcast der Rosa-Luxemburg-Stiftung": {
+   "feed": "https://luxlocal.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "Mit Essen spielt man nicht.": {
+   "feed": "https://anchor.fm/s/1a00c8b8/podcast/rss",
+   "status": "ok"
+  },
+  "Nachgefragt: Krise, Krieg und Konflikte": {
+   "feed": "https://mdswqr.podcaster.de/nachgefragt-gesprache-zum-ukrainekrieg.rss",
+   "status": "ok"
+  },
+  "Netzpolitik Podcast – netzpolitik.org": {
+   "feed": "https://netzpolitik.org/category/netzpolitik-podcast/feed/",
+   "status": "ok"
+  },
+  "Neues aus der Bundespressekonferenz": {
+   "feed": "https://bpk.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "Next Level Verwaltung": {
+   "feed": "https://anchor.fm/s/11793467c/podcast/rss",
+   "status": "ok"
+  },
+  "Niedersachsen calling": {
+   "feed": "https://niedersachsen-calling.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "NXTGEN Podcast | Die Stimme der Einsatzkräfte": {
+   "feed": "https://anchor.fm/s/11a63df88/podcast/rss",
+   "status": "ok"
+  },
+  "Och Menno": {
+   "feed": "https://www.ochmenno.cloud/feed.xml",
+   "status": "ok"
+  },
+  "Ohne Gewehr: Der BundiTalk mit Dampfi und Mampfi": {
+   "feed": "https://anchor.fm/s/18f79d20/podcast/rss",
+   "status": "ok"
+  },
+  "Parlamentsrevue": {
+   "feed": "https://parlamentsrevue.de/feed/mp3/",
+   "status": "ok"
+  },
+  "Passierschein A38": {
+   "feed": "https://lkwb.podcaster.de/passierscheina38.rss",
+   "status": "ok"
+  },
+  "PhV-Bildungspodcast": {
+   "feed": "https://www.phv-bw.de/feed/podcast/phv-bildungspodcast",
+   "status": "ok"
+  },
+  "PinG-Podcast \"Follow the Rechtsstaat\"": {
+   "feed": "https://ping.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "Podcast vom Posten": {
+   "feed": "https://feeds.soundcloud.com/users/soundcloud:users:496436160/sounds.rss",
+   "status": "ok"
+  },
+  "Proud to Be Public Sector": {
+   "feed": "https://anchor.fm/s/d8a98700/podcast/rss",
+   "status": "ok"
+  },
+  "Public Pulse – der Podcast rund um die digitale Zukunft der Verwaltung": {
+   "feed": "https://public-pulse.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "Radio Dreyeckland": {
+   "feed": "https://rdl.de/podcast",
+   "status": "ok"
+  },
+  "RATHAUS-PODCAST der Stadt Meerane": {
+   "feed": "https://anchor.fm/s/aebba52c/podcast/rss",
+   "status": "ok"
+  },
+  "RefPod": {
+   "feed": "https://e4qiwi.podcaster.de/refpod.rss",
+   "status": "ok"
+  },
+  "re|Staat digital – Der ÖFIT-Podcast": {
+   "feed": "https://cdn.stationista.com/feeds/oefit-podcast",
+   "status": "ok"
+  },
+  "Samerberg Podcast - Irgendwas is Oiwei": {
+   "feed": "https://anchor.fm/s/30a55c28/podcast/rss",
+   "status": "ok"
+  },
+  "Schneverdingen Inklusiv - Exklusive Gespräche über inklusive Themen": {
+   "feed": "https://kommune-inklusiv.libsyn.com/rss",
+   "status": "ok"
+  },
+  "Schule, lass mal reden!": {
+   "feed": "https://letscast.fm/podcasts/schule-lass-mal-reden-8e9b93b9/feed",
+   "status": "ok"
+  },
+  "Sicherheitshalber": {
+   "feed": "https://feeds.soundcloud.com/users/soundcloud:users:479331222/sounds.rss",
+   "status": "ok"
+  },
+  "SPRIND – der Podcast der Bundesagentur für Sprunginnovationen": {
+   "feed": "https://sprind.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "StatGespräch": {
+   "feed": "https://www.destatis.de/SiteGlobals/Functions/RSSFeed/DE/Podcast/Podcast.xml",
+   "status": "ok"
+  },
+  "Steuern. Mit Recht! Der DATEV-Podcast": {
+   "feed": "https://steuernmitrecht.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "Streitkräfte und Strategien #Ukraine": {
+   "feed": "https://www.ndr.de/podcast/podcast2998.xml",
+   "status": "ok"
+  },
+  "Taktische Medizin": {
+   "feed": "https://fhtfi8.podcaster.de/taktische-medizin.rss",
+   "status": "ok"
+  },
+  "#TalkDahoam - der Podcast für die Gemeinde Taufkirchen (Vils)": {
+   "feed": "https://btvtl1.podcaster.de/TalkDahoam.rss",
+   "status": "ok"
+  },
+  "Technik Teamwork THW": {
+   "feed": "https://feeds.acast.com/public/shows/6315a5a91d831c0012634f3b",
+   "status": "ok"
+  },
+  "Thores Tine Talk": {
+   "feed": "https://thores-tine-talk.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "Türen zur Kommunalpolitik öffnen": {
+   "feed": "https://letscast.fm/podcasts/tueren-zur-kommunalpolitik-oeffnen-eebd652b/feed",
+   "status": "ok"
+  },
+  "UNBÜROKRATISCH": {
+   "feed": "https://feeds.captivate.fm/unbuerokratisch/",
+   "status": "ok"
+  },
+  "Urbane Daten in vernetzten Städten und Regionen": {
+   "feed": "https://feedpress.me/urbane-daten-in-vernetzen-staedten-und-regionen",
+   "status": "ok"
+  },
+  "Vordenker by Open Innovation City": {
+   "feed": "https://vordenker-podcast.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "Wartenberger Podcast": {
+   "feed": "https://www.wartenberger.de/episodes.rss",
+   "status": "ok"
+  },
+  "Warum Innenstadt?": {
+   "feed": "https://letscast.fm/podcasts/warum-innenstadt-18921ad1/feed",
+   "status": "ok"
+  },
+  "Was tun, Herr General? - Der Podcast zum Ukraine-Krieg": {
+   "feed": "https://www.mdr.de/nachrichten/podcast/general/russland-angriff-krieg-ukraine100-podcast.xml",
+   "status": "ok"
+  },
+  "WIR.SIND.BERGHEIM - Der Podcast": {
+   "feed": "https://letscast.fm/podcasts/wir-sind-bergheim-der-podcast-9bc9f8c8/feed",
+   "status": "ok"
+  },
+  "WirKommunalen - nachgefragt": {
+   "feed": "https://wirkommunalennachgefragt.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "You are fucked – Deutschlands erste Cyberkatastrophe": {
+   "feed": "https://www.mdr.de/mdr-sachsen-anhalt/podcast/you-are-fucked/deutschlands-erste-cyberkatastrophe-hack-anhalt-bitterfeld-100.xml",
+   "status": "ok"
+  },
+  "ZD.BB Podcast": {
+   "feed": "https://letscast.fm/podcasts/zd-bb-podcast-e00a4aa8/feed",
+   "status": "ok"
+  },
+  "ZfD-Radio - der Podcast des Zentrums für Demokratie Treptow-Köpenick": {
+   "feed": "https://anchor.fm/s/3bc5aa2c/podcast/rss",
+   "status": "ok"
+  },
+  "ZollCast – Ihr Podcast für Zoll und Außenwirtschaft": {
+   "feed": "https://anchor.fm/s/5101605c/podcast/rss",
+   "status": "ok"
+  },
+  "Zugehört! Der Podcast des Zentrums für Militärgeschichte und Sozialwissenschaften der Bundeswehr": {
+   "feed": "https://6ybgmn.podcaster.de/zmsbw.rss",
+   "status": "ok"
+  },
+  "„Zwischenhalt“ der Podcast der Stadt Seelze": {
+   "feed": "https://seelze.podcaster.de/zwischenhalt-der-podcast-der-stadt-seelze.rss",
+   "status": "ok"
+  },
+  "Zwischenruf - Der politikwissenschaftliche Podcast rund ums Parlament": {
+   "feed": "https://zwischenruf.podigee.io/feed/mp3",
+   "status": "ok"
+  }
+ }
+}
