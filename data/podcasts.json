@@ -562,5 +562,35 @@
   "https://www.iparl.de/de/home-IParl.html",
   "https://zwischenruf.podigee.io/feed/mp3",
   "von Institutionen"
+ ],
+ [
+  "Der Friedberg Podcast",
+  "https://www.friedberg-hessen.de",
+  "https://anchor.fm/s/f3e6172c/podcast/rss",
+  "aus der Verwaltung"
+ ],
+ [
+  "RefPod",
+  "https://refpod.de",
+  "https://e4qiwi.podcaster.de/refpod.rss",
+  "aus der Verwaltung"
+ ],
+ [
+  "Justitias Töchter. Der Podcast zu feministischer Rechtspolitik",
+  "https://www.djb.de/",
+  "https://justitias-toechter.podigee.io/feed/mp3",
+  "aus der Zivilgesellschaft"
+ ],
+ [
+  "Steuern. Mit Recht! Der DATEV-Podcast",
+  "https://www.datev-magazin.de/tag/podcast",
+  "https://steuernmitrecht.podigee.io/feed/mp3",
+  "Privatwirtschaft"
+ ],
+ [
+  "Einmischen! Politik Podcast",
+  "https://podcaste97de5.podigee.io/",
+  "https://podcaste97de5.podigee.io/feed/mp3",
+  "Politik"
  ]
 ]
