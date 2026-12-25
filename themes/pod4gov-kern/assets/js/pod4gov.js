@@ -37,10 +37,14 @@
     times.forEach(function(t){var u=t.getAttribute('data-feed');(by[u]=by[u]||[]).push(t)});
     var urls=Object.keys(by),next=0;
     // Pausiert: letzte Episode älter als ein Jahr -> Eintrag markieren (Liste ausgegraut, Karte mit Banderole)
+    // Beendet: letzte Episode älter als zwei Jahre -> Banderole zeigt "beendet" statt "pausiert"
     function mark(t){
       var d=t.getAttribute('datetime'),el=t.closest('tr,li.card');
       if(!el)return;
-      el.classList.toggle('is-paused',!!d&&new Date(d).getTime()<Date.now()-365*864e5);
+      var age=d?(Date.now()-new Date(d).getTime())/864e5:0,ended=age>730,ribbon=el.querySelector('.card__ribbon');
+      el.classList.toggle('is-paused',age>365);
+      el.classList.toggle('is-ended',ended);
+      if(ribbon)ribbon.textContent=ended?'beendet':'pausiert';
     }
     times.forEach(mark);
     function parse(text){
