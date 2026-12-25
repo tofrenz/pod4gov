@@ -166,7 +166,7 @@
     {
       "name": "statPodcasts",
       "label": "Kennzahl: Anzahl Podcasts",
-      "value": "100",
+      "value": "101",
       "type": "text",
       "group": "Startseite"
     },
