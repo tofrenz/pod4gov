@@ -140,3 +140,9 @@ html[data-kern-theme="dark"] .band .kern-link,html[data-kern-theme="dark"] .hero
 .card__ep{margin:0;font-size:.85rem;font-variant-numeric:tabular-nums}
 html[data-kern-theme="dark"] .card__ep,html[data-kern-theme="dark"] .podcast-table td.ep{color:#f1ecf9}
 @media(max-width:46rem){.podcast-table td.ep::before{content:"Letzte Episode: "}}
+
+/* Pausiert: letzte Episode älter als ein Jahr */
+.card{position:relative}
+.card__ribbon{display:none;position:absolute;top:1.3rem;right:-2.6rem;width:9.5rem;padding:.2rem 0;text-align:center;transform:rotate(45deg);background:#b3261e;color:#fff;font-size:.8rem;font-weight:700;letter-spacing:.04em;box-shadow:0 1px 3px rgba(0,0,0,.4);z-index:2;pointer-events:none}
+.card.is-paused .card__ribbon{display:block}
+.podcast-table tr.is-paused>*{opacity:.5;filter:grayscale(1)}

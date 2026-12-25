@@ -2,6 +2,7 @@
 """Erzeugt aus data/podcasts.json die CSV und den HTML-Block für die Publii-Seite
 "Podcast-Liste" (content/podcast-liste.html). Lizenz: EUPL-1.2"""
 import json, csv, html, re, unicodedata
+from datetime import date, timedelta
 from pathlib import Path
 
 base = Path(__file__).resolve().parent
@@ -46,6 +47,11 @@ def episode_time(e):
     shown = "%s.%s.%s" % (d[8:10], d[5:7], d[0:4]) if d else "–"
     return '<time data-feed="%s" datetime="%s">%s</time>' % (html.escape(e["feed"], quote=True), d, shown)
 
+def paused(e):
+    # Pausiert: letzte Episode liegt mehr als ein Jahr zurück (die Seite prüft das im Browser nach dem Live-Abruf erneut)
+    d = episodes.get(e["name"], "")
+    return bool(d) and date.fromisoformat(d) < date.today() - timedelta(days=365)
+
 def link(url, label):
     if not url:
         return "–"
@@ -85,8 +91,8 @@ for e in items:
         cur = e["letter"]
         out.append('<tr class="letter"><th colspan="5" id="buchstabe-%s" scope="colgroup">%s</th></tr>' % ("0-9" if cur == "#" else cur.lower(), "0–9" if cur == "#" else cur))
     pills = "".join('<span class="pill">%s</span>' % html.escape(c) for c in e["cats"])
-    out.append('<tr data-cats="%s"><th scope="row">%s</th><td>%s</td><td>%s</td><td>%s</td><td class="ep">%s</td></tr>' % (
-        " ".join(slug(c) for c in e["cats"]), html.escape(e["name"]), link(e["web"], "Webseite"), link(e["feed"], "Feed"), pills, episode_time(e)))
+    out.append('<tr%s data-cats="%s"><th scope="row">%s</th><td>%s</td><td>%s</td><td>%s</td><td class="ep">%s</td></tr>' % (
+        ' class="is-paused"' if paused(e) else "", " ".join(slug(c) for c in e["cats"]), html.escape(e["name"]), link(e["web"], "Webseite"), link(e["feed"], "Feed"), pills, episode_time(e)))
 out += ["</tbody>", "</table>", "</div>", "</div>"]
 
 # Kartenansicht – Cover-URLs stammen aus den Feeds (data/covers.json), werden live vom Server des Podcasts geladen
@@ -108,8 +114,8 @@ for e in items:
     links = []
     if e["web"]: links.append('<a class="card__link" href="%s" rel="noopener">Webseite</a>' % html.escape(e["web"], quote=True))
     if e["feed"]: links.append('<a class="card__link" href="%s" rel="noopener">Feed</a>' % html.escape(e["feed"], quote=True))
-    out.append('<li class="card" data-cats="%s">%s<div class="card__body"><h3 class="card__title">%s</h3><p class="card__pills">%s</p><p class="card__ep">Letzte Episode: %s</p><p class="card__links">%s</p></div></li>' % (
-        " ".join(slug(c) for c in e["cats"]), cover(e), html.escape(e["name"]), pills, episode_time(e), " ".join(links)))
+    out.append('<li class="card%s" data-cats="%s">%s<span class="card__ribbon" aria-hidden="true">pausiert</span><div class="card__body"><h3 class="card__title">%s</h3><p class="card__pills">%s</p><p class="card__ep">Letzte Episode: %s</p><p class="card__links">%s</p></div></li>' % (
+        " is-paused" if paused(e) else "", " ".join(slug(c) for c in e["cats"]), cover(e), html.escape(e["name"]), pills, episode_time(e), " ".join(links)))
 out += ["</ul>", "</div>"]
 (base.parent / "content" / "podcast-liste.html").write_text("\n".join(out) + "\n", encoding="utf-8")
 print(len(items), "Einträge,", len(allcats), "Kategorien, Buchstaben:", "".join(letters))

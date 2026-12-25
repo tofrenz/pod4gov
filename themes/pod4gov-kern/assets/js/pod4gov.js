@@ -34,6 +34,13 @@
     var by={};
     times.forEach(function(t){var u=t.getAttribute('data-feed');(by[u]=by[u]||[]).push(t)});
     var urls=Object.keys(by),next=0;
+    // Pausiert: letzte Episode älter als ein Jahr -> Eintrag markieren (Liste ausgegraut, Karte mit Banderole)
+    function mark(t){
+      var d=t.getAttribute('datetime'),el=t.closest('tr,li.card');
+      if(!el)return;
+      el.classList.toggle('is-paused',!!d&&new Date(d).getTime()<Date.now()-365*864e5);
+    }
+    times.forEach(mark);
     function parse(text){
       var f=text.search(/<(item|entry)[\s>]/);
       if(f<0)return null;
@@ -60,6 +67,7 @@
       by[u].forEach(function(t){
         t.setAttribute('datetime',d.toISOString().slice(0,10));
         t.textContent=d.toLocaleDateString('de-DE',{day:'2-digit',month:'2-digit',year:'numeric'});
+        mark(t);
       });
     }
     function worker(){
