@@ -45,6 +45,8 @@ except FileNotFoundError:
 def episode_time(e):
     d = episodes.get(e["name"], "")
     shown = "%s.%s.%s" % (d[8:10], d[5:7], d[0:4]) if d else "–"
+    if archived(e):  # ohne data-feed: kein Live-Abruf mehr, die Seite lässt die Banderole unverändert
+        return '<time datetime="%s">%s</time>' % (d, shown)
     return '<time data-feed="%s" datetime="%s">%s</time>' % (html.escape(e["feed"], quote=True), d, shown)
 
 def older_than(e, days):
@@ -60,8 +62,24 @@ def ended(e):
     # Beendet: letzte Episode liegt mehr als zwei Jahre zurück (zusätzlich zu "pausiert", ändert den Text der Banderole)
     return older_than(e, 730)
 
+# Archiviert: Feed hat dreimal innerhalb von drei Monaten nicht funktioniert (data/check_feeds.py). Hat Vorrang vor
+# "beendet" und "pausiert"; Webseite und Feed werden nicht mehr verlinkt, die Adressen bleiben in podcasts.json.
+try:
+    feed_status = json.loads((base / "feed-status.json").read_text(encoding="utf-8"))["feeds"]
+except FileNotFoundError:
+    feed_status = {}
+
+def archived(e):
+    s = feed_status.get(e["name"], {})
+    return "archiviert" in s and s.get("feed") == e["feed"]
+
 def status_classes(e):
+    if archived(e):
+        return ["is-paused", "is-archived"]
     return (["is-paused"] if paused(e) else []) + (["is-ended"] if ended(e) else [])
+
+def ribbon(e):
+    return "archiviert" if archived(e) else "beendet" if ended(e) else "pausiert"
 
 def link(url, label):
     if not url:
@@ -103,7 +121,7 @@ for e in items:
         out.append('<tr class="letter"><th colspan="5" id="buchstabe-%s" scope="colgroup">%s</th></tr>' % ("0-9" if cur == "#" else cur.lower(), "0–9" if cur == "#" else cur))
     pills = "".join('<span class="pill">%s</span>' % html.escape(c) for c in e["cats"])
     out.append('<tr%s data-cats="%s"><th scope="row">%s</th><td>%s</td><td>%s</td><td>%s</td><td class="ep">%s</td></tr>' % (
-        ' class="%s"' % " ".join(status_classes(e)) if paused(e) else "", " ".join(slug(c) for c in e["cats"]), html.escape(e["name"]), link(e["web"], "Webseite"), link(e["feed"], "Feed"), pills, episode_time(e)))
+        ' class="%s"' % " ".join(status_classes(e)) if status_classes(e) else "", " ".join(slug(c) for c in e["cats"]), html.escape(e["name"]), link("" if archived(e) else e["web"], "Webseite"), link("" if archived(e) else e["feed"], "Feed"), pills, episode_time(e)))
 out += ["</tbody>", "</table>", "</div>", "</div>"]
 
 # Kartenansicht – Cover-URLs stammen aus den Feeds (data/covers.json), werden live vom Server des Podcasts geladen
@@ -125,10 +143,10 @@ for e in items:
         out.append('<li class="card-letter" id="karten-%s">%s</li>' % ("0-9" if cur == "#" else cur.lower(), "0–9" if cur == "#" else cur))
     pills = "".join('<span class="pill">%s</span>' % html.escape(c) for c in e["cats"])
     links = []
-    if e["web"]: links.append('<a class="card__link" href="%s" rel="noopener">Webseite</a>' % html.escape(e["web"], quote=True))
-    if e["feed"]: links.append('<a class="card__link" href="%s" rel="noopener">Feed</a>' % html.escape(e["feed"], quote=True))
+    if e["web"] and not archived(e): links.append('<a class="card__link" href="%s" rel="noopener">Webseite</a>' % html.escape(e["web"], quote=True))
+    if e["feed"] and not archived(e): links.append('<a class="card__link" href="%s" rel="noopener">Feed</a>' % html.escape(e["feed"], quote=True))
     out.append('<li class="card%s" data-cats="%s">%s<span class="card__ribbon" aria-hidden="true">%s</span><div class="card__body"><h3 class="card__title">%s</h3><p class="card__pills">%s</p><p class="card__ep">Letzte Episode: %s</p><p class="card__links">%s</p></div></li>' % (
-        "".join(" " + c for c in status_classes(e)) + (" is-highlight" if e["name"] in HERVORGEHOBEN else ""), " ".join(slug(c) for c in e["cats"]), cover(e), "beendet" if ended(e) else "pausiert", html.escape(e["name"]), pills, episode_time(e), " ".join(links)))
+        "".join(" " + c for c in status_classes(e)) + (" is-highlight" if e["name"] in HERVORGEHOBEN else ""), " ".join(slug(c) for c in e["cats"]), cover(e), ribbon(e), html.escape(e["name"]), pills, episode_time(e), " ".join(links)))
 out += ["</ul>", "</div>"]
 (base.parent / "content" / "podcast-liste.html").write_text("\n".join(out) + "\n", encoding="utf-8")
 print(len(items), "Einträge,", len(allcats), "Kategorien, Buchstaben:", "".join(letters))
