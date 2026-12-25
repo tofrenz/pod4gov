@@ -2,6 +2,8 @@
 """Prüft, ob die Feeds der Podcasts noch funktionieren, und führt data/feed-status.json.
 
 Regel: Ein Podcast gilt als archiviert, wenn sein Feed dreimal innerhalb von drei Monaten nicht funktioniert hat.
+- Ausnahme: Ist der Podcast schon pausiert oder beendet (letzte Episode älter als ein Jahr) und der Feed eindeutig weg
+  (404, 410, Domain existiert nicht), wird er sofort archiviert. Serverfehler können vorübergehen und reichen dafür nicht.
 - Als Fehlschlag zählt nur, was eindeutig ist: 404, 410, Serverfehler (5xx) oder eine nicht mehr existierende Domain.
 - Gesperrte oder unklare Abrufe (403, 429, Zeitüberschreitung, Webseite statt Feed ...) heißen "unklar" und zählen nicht.
 - Zwischen zwei gezählten Fehlschlägen liegen mindestens 20 Tage, ein kurzer Ausfall reicht also nicht.
@@ -15,6 +17,7 @@ from pathlib import Path
 
 ANZAHL = 3          # so viele Fehlschläge ...
 ZEITRAUM = 92       # ... innerhalb so vieler Tage (drei Monate)
+PAUSIERT = 365      # Tage ohne neue Episode, ab denen ein Podcast pausiert ist (wie in build.py)
 MINDESTABSTAND = 20 # Tage zwischen zwei gezählten Fehlschlägen
 
 base = Path(__file__).resolve().parent
@@ -49,7 +52,7 @@ def check(url, versuche=3, pause=20):
             time.sleep(pause)
     return status, grund
 
-def fortschreiben(alt, url, status, grund, heute):
+def fortschreiben(alt, url, status, grund, heute, letzte=""):
     """Neuer Eintrag eines Feeds aus dem bisherigen Eintrag und dem heutigen Ergebnis."""
     if not alt or alt.get("feed") != url:
         alt = {}
@@ -63,7 +66,9 @@ def fortschreiben(alt, url, status, grund, heute):
     archiviert = alt.get("archiviert")
     if not archiviert:
         fehler = [f for f in fehler if (heute - date.fromisoformat(f["datum"])).days <= ZEITRAUM]
-        if len(fehler) >= ANZAHL:
+        pausiert = bool(letzte) and (heute - date.fromisoformat(letzte)).days > PAUSIERT
+        weg = status == "fehler" and not grund.startswith("HTTP 5")
+        if len(fehler) >= ANZAHL or (pausiert and weg):
             archiviert = heute.isoformat()
     if fehler:
         neu["fehler"] = fehler
@@ -79,7 +84,8 @@ def main():
     if sum(s != "ok" for s, _ in ergebnis) > len(rows) / 3:
         sys.exit("Mehr als ein Drittel der Feeds nicht erreichbar: vermutlich ein Problem der Prüfung, nichts gespeichert.")
     heute = date.today()
-    feeds = {r[0]: fortschreiben(alt.get(r[0]), r[2], s, g, heute) for r, (s, g) in zip(rows, ergebnis)}
+    episoden = json.loads((base / "letzte-episode.json").read_text(encoding="utf-8"))
+    feeds = {r[0]: fortschreiben(alt.get(r[0]), r[2], s, g, heute, episoden.get(r[0], "")) for r, (s, g) in zip(rows, ergebnis)}
     target.write_text(json.dumps({"letzte_pruefung": heute.isoformat(), "feeds": feeds}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print("%d Feeds geprüft, %d ok" % (len(feeds), sum(f["status"] == "ok" for f in feeds.values())))
     for name, f in feeds.items():

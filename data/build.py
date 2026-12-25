@@ -62,7 +62,8 @@ def ended(e):
     # Beendet: letzte Episode liegt mehr als zwei Jahre zurück (zusätzlich zu "pausiert", ändert den Text der Banderole)
     return older_than(e, 730)
 
-# Archiviert: Feed hat dreimal innerhalb von drei Monaten nicht funktioniert (data/check_feeds.py). Hat Vorrang vor
+# Archiviert: Feed hat dreimal innerhalb von drei Monaten nicht funktioniert, bei pausierten und beendeten
+# Podcasts sofort (data/check_feeds.py). Hat Vorrang vor
 # "beendet" und "pausiert"; Webseite und Feed werden nicht mehr verlinkt, die Adressen bleiben in podcasts.json.
 try:
     feed_status = json.loads((base / "feed-status.json").read_text(encoding="utf-8"))["feeds"]
