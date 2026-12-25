@@ -58,3 +58,6 @@ Die Podcast-Liste bietet neben der Tabelle eine Kartenansicht. Die Cover werden 
 
 ## Pflege der Liste per Excel
 `data/podcasts.xlsx` ist die Bearbeitungsdatei (Blätter Podcasts, Ausgeblendet, Kategorien). Nach der Bearbeitung `python3 data/import_xlsx.py --build` ausführen: Das aktualisiert `podcasts.json`, `ausgeblendet.json`, `covers.json`, `podcasts.csv` und `content/podcast-liste.html`. Stand 25.12.2026: 94 Einträge (5 Einträge nach Prüfung entfernt, ausgeblendete Einträge gelöscht).
+
+## Datum der letzten Episode
+Liste und Karten zeigen das Datum der letzten Episode. Der Browser lädt es beim Aufruf **live aus dem Feed des jeweiligen Podcasts** (nur der Anfang des Feeds, `assets/js/pod4gov.js`). Das klappt nur bei Feeds, die den Abruf aus dem Browser erlauben (CORS), etwa die Hälfte. Für alle anderen zeigt die Seite einen Grundwert aus `data/letzte-episode.json` (Stand 25.12.2026, Quelle: Feed bzw. fyyd). Grundwerte aktualisieren: `python3 data/update_episoden.py`, danach `python3 data/build.py`. Zwei Podcasts haben keinen Grundwert (Anzeige „–“). Datenschutzerklärung: Beim Aufruf der Seite werden die Feeds der Podcasts direkt von deren Servern abgerufen.

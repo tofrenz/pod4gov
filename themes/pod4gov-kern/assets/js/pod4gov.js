@@ -27,6 +27,49 @@
       (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Kopiert';setTimeout(function(){b.textContent=old},1800)}).catch(function(){window.prompt('URL kopieren:',t)});
     });
   });
+  // Datum der letzten Episode live aus dem Feed des Podcasts (nur wenn der Feed den Abruf aus dem Browser erlaubt)
+  (function(){
+    var times=document.querySelectorAll('time[data-feed]');
+    if(!times.length||!window.fetch||!window.TextDecoder)return;
+    var by={};
+    times.forEach(function(t){var u=t.getAttribute('data-feed');(by[u]=by[u]||[]).push(t)});
+    var urls=Object.keys(by),next=0;
+    function parse(text){
+      var f=text.search(/<(item|entry)[\s>]/);
+      if(f<0)return null;
+      var rest=text.slice(f),re=/<pubDate>([^<]+)<\/pubDate>|<(?:published|updated)>([^<]+)<\/(?:published|updated)>/g,m,n=0,best=null;
+      while((m=re.exec(rest))&&n<3){var d=new Date((m[1]||m[2]).trim());if(!isNaN(d)){n++;if(!best||d>best)best=d}}
+      return best;
+    }
+    function load(u){
+      var ctl=new AbortController(),to=setTimeout(function(){ctl.abort()},10000);
+      return fetch(u,{signal:ctl.signal,credentials:'omit',referrerPolicy:'no-referrer'}).then(function(r){
+        if(!r.ok||!r.body)throw 0;
+        var rd=r.body.getReader(),dec=new TextDecoder(),buf='';
+        return (function pump(){
+          return rd.read().then(function(x){
+            if(x.value)buf+=dec.decode(x.value,{stream:true});
+            var hits=(buf.slice(Math.max(0,buf.search(/<(item|entry)[\s>]/))).match(/<pubDate>|<published>|<updated>/g)||[]).length;
+            if(x.done||hits>=3||buf.length>600000){try{ctl.abort()}catch(e){}return parse(buf)}
+            return pump();
+          });
+        })();
+      }).then(function(d){clearTimeout(to);return d},function(){clearTimeout(to);return null});
+    }
+    function show(u,d){
+      by[u].forEach(function(t){
+        t.setAttribute('datetime',d.toISOString().slice(0,10));
+        t.textContent=d.toLocaleDateString('de-DE',{day:'2-digit',month:'2-digit',year:'numeric'});
+      });
+    }
+    function worker(){
+      var u=urls[next++];
+      if(!u)return;
+      load(u).then(function(d){if(d&&d.getFullYear()>2000&&d<=new Date(Date.now()+864e5*2))show(u,d)}).then(worker);
+    }
+    function start(){for(var i=0;i<6;i++)worker()}
+    if(document.readyState==='complete')start();else window.addEventListener('load',start);
+  })();
   var chips=document.querySelectorAll('.chip[data-cat]');
   if(!chips.length)return;
   var view='table',cat='alle';

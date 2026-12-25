@@ -134,3 +134,9 @@ html[data-kern-theme="dark"] .hero .kern-btn--primary,html[data-kern-theme="dark
 html[data-kern-theme="dark"] .hero .kern-btn--secondary,html[data-kern-theme="dark"] .hero .kern-btn--secondary *,html[data-kern-theme="dark"] .band,html[data-kern-theme="dark"] .band *:not(.kern-link),html[data-kern-theme="dark"] .hero__title,html[data-kern-theme="dark"] .hero__lead{color:#fff}
 html[data-kern-theme="dark"] .band .kern-link,html[data-kern-theme="dark"] .hero__kicker{color:#dd9933}
 .hero .kern-btn--secondary,.hero .kern-btn--secondary .kern-label{color:#fff!important}
+
+/* Datum der letzten Episode */
+.podcast-table td.ep{white-space:nowrap;font-variant-numeric:tabular-nums}
+.card__ep{margin:0;font-size:.85rem;font-variant-numeric:tabular-nums}
+html[data-kern-theme="dark"] .card__ep,html[data-kern-theme="dark"] .podcast-table td.ep{color:#f1ecf9}
+@media(max-width:46rem){.podcast-table td.ep::before{content:"Letzte Episode: "}}

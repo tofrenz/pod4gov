@@ -35,6 +35,17 @@ with open(base / "podcasts.csv", "w", newline="", encoding="utf-8") as f:
     for e in items:
         w.writerow([e["name"], e["web"], e["feed"], ", ".join(e["cats"])])
 
+# Datum der letzten Episode: Grundwert aus data/letzte-episode.json, die Seite aktualisiert ihn live aus dem Feed des Podcasts
+try:
+    episodes = json.loads((base / "letzte-episode.json").read_text(encoding="utf-8"))
+except FileNotFoundError:
+    episodes = {}
+
+def episode_time(e):
+    d = episodes.get(e["name"], "")
+    shown = "%s.%s.%s" % (d[8:10], d[5:7], d[0:4]) if d else "–"
+    return '<time data-feed="%s" datetime="%s">%s</time>' % (html.escape(e["feed"], quote=True), d, shown)
+
 def link(url, label):
     if not url:
         return "–"
@@ -66,16 +77,16 @@ for c in allcats:
     out.append('<li><button type="button" class="chip" data-cat="%s" aria-pressed="false">%s</button></li>' % (slug(c), html.escape(c)))
 out.append('</ul>')
 out += ['<div class="view view-table">', '<div class="table-wrap">', '<table class="podcast-table">',
-        '<thead><tr><th scope="col">Name</th><th scope="col">Webseite</th><th scope="col">Feed</th><th scope="col">Kategorie</th></tr></thead>',
+        '<thead><tr><th scope="col">Name</th><th scope="col">Webseite</th><th scope="col">Feed</th><th scope="col">Kategorie</th><th scope="col">Letzte Episode</th></tr></thead>',
         '<tbody>']
 cur = None
 for e in items:
     if e["letter"] != cur:
         cur = e["letter"]
-        out.append('<tr class="letter"><th colspan="4" id="buchstabe-%s" scope="colgroup">%s</th></tr>' % ("0-9" if cur == "#" else cur.lower(), "0–9" if cur == "#" else cur))
+        out.append('<tr class="letter"><th colspan="5" id="buchstabe-%s" scope="colgroup">%s</th></tr>' % ("0-9" if cur == "#" else cur.lower(), "0–9" if cur == "#" else cur))
     pills = "".join('<span class="pill">%s</span>' % html.escape(c) for c in e["cats"])
-    out.append('<tr data-cats="%s"><th scope="row">%s</th><td>%s</td><td>%s</td><td>%s</td></tr>' % (
-        " ".join(slug(c) for c in e["cats"]), html.escape(e["name"]), link(e["web"], "Webseite"), link(e["feed"], "Feed"), pills))
+    out.append('<tr data-cats="%s"><th scope="row">%s</th><td>%s</td><td>%s</td><td>%s</td><td class="ep">%s</td></tr>' % (
+        " ".join(slug(c) for c in e["cats"]), html.escape(e["name"]), link(e["web"], "Webseite"), link(e["feed"], "Feed"), pills, episode_time(e)))
 out += ["</tbody>", "</table>", "</div>", "</div>"]
 
 # Kartenansicht – Cover-URLs stammen aus den Feeds (data/covers.json), werden live vom Server des Podcasts geladen
@@ -97,8 +108,8 @@ for e in items:
     links = []
     if e["web"]: links.append('<a class="card__link" href="%s" rel="noopener">Webseite</a>' % html.escape(e["web"], quote=True))
     if e["feed"]: links.append('<a class="card__link" href="%s" rel="noopener">Feed</a>' % html.escape(e["feed"], quote=True))
-    out.append('<li class="card" data-cats="%s">%s<div class="card__body"><h3 class="card__title">%s</h3><p class="card__pills">%s</p><p class="card__links">%s</p></div></li>' % (
-        " ".join(slug(c) for c in e["cats"]), cover(e), html.escape(e["name"]), pills, " ".join(links)))
+    out.append('<li class="card" data-cats="%s">%s<div class="card__body"><h3 class="card__title">%s</h3><p class="card__pills">%s</p><p class="card__ep">Letzte Episode: %s</p><p class="card__links">%s</p></div></li>' % (
+        " ".join(slug(c) for c in e["cats"]), cover(e), html.escape(e["name"]), pills, episode_time(e), " ".join(links)))
 out += ["</ul>", "</div>"]
 (base.parent / "content" / "podcast-liste.html").write_text("\n".join(out) + "\n", encoding="utf-8")
 print(len(items), "Einträge,", len(allcats), "Kategorien, Buchstaben:", "".join(letters))
