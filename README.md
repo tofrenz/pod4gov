@@ -3,7 +3,7 @@
 Statische Neuauflage von [pod4gov.de](https://pod4gov.de) („Podcasts für die Verwaltung“) mit dem Static-CMS [Publii](https://getpublii.com) und einem Theme auf Basis von [KERN-UX](https://kern-ux.de). Die Seite bietet:
 
 1. **Startseite** mit den beiden Feeds „Podcastsammlung“ und „Podcastkuration“ (Feed-URLs bei fyyd, per Theme-Einstellung änderbar).
-2. **Seite „Podcast-Liste“**: alphabetisch sortierte Tabelle mit Name, Webseite, Feed und Kategorie (107 Einträge, Stand 25.12.2026), dazu A–Z-Register und Kategorie-Filter (kleines JavaScript, `assets/js/site.js`).
+2. **Seite „Podcast-Liste“**: alphabetisch sortierte Tabelle mit Name, Webseite, Feed und Kategorie (108 Einträge, Stand 25.12.2026), dazu A–Z-Register und Kategorie-Filter (kleines JavaScript, `assets/js/site.js`).
 
 Startseite mit Hero-Bild, Feed-Karten (inkl. „URL kopieren“) und Bildband.
 
@@ -54,10 +54,10 @@ Die Pixabay-Lizenz erlaubt freie Nutzung, aber keinen Weiterverkauf unverändert
 Aus dem Prüfbericht „pod4gov App: Ergebnis Schritt 1“ übernommen: 12 Feed-Adressen korrigiert bzw. ergänzt, „Der Podcast zum Zensus 2022“ durch „StatGespräch“ (destatis.de) ersetzt, 9 Einträge mit defektem Feed ausgeblendet (`data/ausgeblendet.json`, nicht in der Liste, aber zur Nachverfolgung erhalten).
 
 ## Kartenansicht und Cover
-Die Podcast-Liste bietet neben der Tabelle eine Kartenansicht. Die Cover werden **live** vom Server des jeweiligen Podcasts geladen (Cover-URL aus dem Feed, hinterlegt in `data/covers.json`, 101 von 107 Podcasts, Stand 25.12.2026; ohne Cover erscheint ein Platzhalter mit Anfangsbuchstaben). Die Bilder liegen nicht im Repository, sie gehören den jeweiligen Podcast-Machern und stehen nicht unter der EUPL-1.2. Beim Laden der Kartenansicht werden die Bilder direkt von den Servern der Podcasts abgerufen (Bilder werden erst geladen, wenn „Karten“ gewählt wird; Referrer wird nicht übertragen). Datenschutzerklärung entsprechend ergänzen.
+Die Podcast-Liste bietet neben der Tabelle eine Kartenansicht. Die Cover werden **live** vom Server des jeweiligen Podcasts geladen (Cover-URL aus dem Feed, hinterlegt in `data/covers.json`, 102 von 108 Podcasts, Stand 25.12.2026; ohne Cover erscheint ein Platzhalter mit Anfangsbuchstaben). Die Bilder liegen nicht im Repository, sie gehören den jeweiligen Podcast-Machern und stehen nicht unter der EUPL-1.2. Beim Laden der Kartenansicht werden die Bilder direkt von den Servern der Podcasts abgerufen (Bilder werden erst geladen, wenn „Karten“ gewählt wird; Referrer wird nicht übertragen). Datenschutzerklärung entsprechend ergänzen.
 
 ## Pflege der Liste per Excel
-`data/podcasts.xlsx` ist die Bearbeitungsdatei (Blätter Podcasts, Ausgeblendet, Kategorien). Nach der Bearbeitung `python3 data/import_xlsx.py --build` ausführen: Das aktualisiert `podcasts.json`, `ausgeblendet.json`, `covers.json`, `podcasts.csv` und `content/podcast-liste.html`. Stand 25.12.2026: 107 Einträge (5 Einträge nach Prüfung entfernt, ausgeblendete Einträge gelöscht, 13 ergänzt).
+`data/podcasts.xlsx` ist die Bearbeitungsdatei (Blätter Podcasts, Ausgeblendet, Kategorien). Nach der Bearbeitung `python3 data/import_xlsx.py --build` ausführen: Das aktualisiert `podcasts.json`, `ausgeblendet.json`, `covers.json`, `podcasts.csv` und `content/podcast-liste.html`. Stand 25.12.2026: 108 Einträge (5 Einträge nach Prüfung entfernt, ausgeblendete Einträge gelöscht, 14 ergänzt).
 
 ## Datum der letzten Episode
 Liste und Karten zeigen das Datum der letzten Episode. Der Browser lädt es beim Aufruf **live aus dem Feed des jeweiligen Podcasts** (nur der Anfang des Feeds, `assets/js/pod4gov.js`). Das klappt nur bei Feeds, die den Abruf aus dem Browser erlauben (CORS), etwa die Hälfte. Für alle anderen zeigt die Seite einen Grundwert aus `data/letzte-episode.json` (Stand 25.12.2026, Quelle: Feed bzw. fyyd). Grundwerte aktualisieren: `python3 data/update_episoden.py`, danach `python3 data/build.py`. Zwei Podcasts haben keinen Grundwert (Anzeige „–“). Datenschutzerklärung: Beim Aufruf der Seite werden die Feeds der Podcasts direkt von deren Servern abgerufen.
