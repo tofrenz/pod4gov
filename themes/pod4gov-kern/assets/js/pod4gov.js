@@ -14,7 +14,9 @@
   // Cover, die nicht laden, durch Platzhalter ersetzen
   document.addEventListener('error',function(ev){
     var i=ev.target;
-    if(!i||i.tagName!=='IMG'||!i.classList.contains('card__img'))return;
+    if(!i||i.tagName!=='IMG')return;
+    i=i.closest('.card__img'); // Publii verpackt das Bild in <figure class="card__img">
+    if(!i)return;
     var d=document.createElement('div');
     d.className='card__img card__img--empty';d.setAttribute('aria-hidden','true');
     var t=i.closest('.card').querySelector('.card__title');
