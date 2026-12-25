@@ -68,7 +68,7 @@ letters = sorted({e["letter"] for e in items}, key=lambda c: ("~" if c == "#" el
 allcats = sorted({c for e in items for c in e["cats"]}, key=key)
 slug = lambda c: re.sub(r"[^a-z0-9]+", "-", key(c)).strip("-")
 
-out = ['<div class="list-intro"><p>%d Podcasts, alphabetisch sortiert. Stand: Oktober 2026.</p></div>' % len(items),
+out = ['<div class="list-intro"><p>%d Podcasts, alphabetisch sortiert. Stand: Dezember 2026.</p></div>' % len(items),
        '<nav class="az" aria-label="Alphabetisches Register">']
 alpha = [chr(c) for c in range(65, 91)] + ["#"]
 for c in alpha:
