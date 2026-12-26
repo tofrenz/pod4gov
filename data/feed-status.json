@@ -161,10 +161,6 @@
    "feed": "https://anchor.fm/s/117ac4230/podcast/rss",
    "status": "ok"
   },
-  "Hauptstadt - Das Briefing": {
-   "feed": "https://access.acast.com/rss/hauptstadt-der-podcast",
-   "status": "ok"
-  },
   "IM EINSATZ – Der Podcast für den Katastrophenschutz": {
    "feed": "https://2jxqpe.podcaster.de/imeinsatz.rss",
    "status": "ok"
@@ -177,8 +173,8 @@
    "feed": "https://bayern-innovativ.podigee.io/feed/mp3",
    "status": "ok"
   },
-  "Jetzt mal unter uns!": {
-   "feed": "https://zfk-podcast-jetzt-mal-unter-uns.podigee.io/feed/mp3",
+  "Im Fokus - Der ZFK-Podcast": {
+   "feed": "https://im-fokus-zfk-podcast.podigee.io/feed/mp3",
    "status": "ok"
   },
   "Justitias Töchter. Der Podcast zu feministischer Rechtspolitik": {
