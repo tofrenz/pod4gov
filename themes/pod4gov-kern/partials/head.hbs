@@ -11,9 +11,12 @@
     {{{publiiHead}}}
     {{canonicalLink}}
     {{socialMetaTags}}
+    <link rel="icon" href="{{@website.assetsUrl}}/images/favicon.ico" sizes="48x48">
+    <link rel="icon" href="{{@website.assetsUrl}}/images/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="{{@website.assetsUrl}}/images/apple-touch-icon.png">
     <link rel="stylesheet" href="{{@website.assetsUrl}}/css/kern.min.css">
     <link rel="stylesheet" href="{{css "style.css"}}">
-    <script src="{{@website.assetsUrl}}/js/pod4gov.js?v=3" defer></script>
+    <script src="{{@website.assetsUrl}}/js/pod4gov.js?v=4" defer></script>
     {{{@headCustomCode}}}
 </head>
 <body class="kern-body kern-light">
@@ -23,7 +26,7 @@
         <div class="kern-container">
             <header class="site-header">
                 <a class="site-brand" href="{{@website.url}}">
-                    <img class="site-logo" src="{{@website.assetsUrl}}/images/logo.png" alt="pod4gov-Logo" width="56" height="56">
+                    <img class="site-logo" src="{{@website.assetsUrl}}/images/logo.svg" alt="pod4gov-Logo" width="56" height="56">
                     <span class="site-brand__text">
                         <span class="kern-title kern-title--large">{{@website.name}}</span>
                         <span class="kern-body kern-body--small">Podcasts für die Verwaltung</span>

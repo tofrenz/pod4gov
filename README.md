@@ -48,7 +48,7 @@ Die Fotos in `themes/pod4gov-kern/assets/images-pixabay/` stehen **nicht** unter
 - `hero-mikrofon.jpg` – Pic_Panther, Pixabay (ID 6799304)
 - `rathaus-hannover.jpg` – Kookay, Pixabay (ID 4152279)
 
-Die Pixabay-Lizenz erlaubt freie Nutzung, aber keinen Weiterverkauf unverändert und keine Aufnahme in eigene Foto-Sammlungen. Wer die Bilder nicht verwenden möchte, ersetzt sie durch eigene Dateien gleichen Namens. Logo und Icons (`assets/images/*.svg`) sind eigene Arbeiten unter EUPL-1.2.
+Die Pixabay-Lizenz erlaubt freie Nutzung, aber keinen Weiterverkauf unverändert und keine Aufnahme in eigene Foto-Sammlungen. Wer die Bilder nicht verwenden möchte, ersetzt sie durch eigene Dateien gleichen Namens. Logo und Icons (`assets/images/`, weitere Fassungen in `logo/`) sind eigene Arbeiten unter EUPL-1.2. Der Schriftzug in `logo/logo-hell.svg` und `logo/logo-dunkel.svg` ist in Pfade umgewandelt (Fira Sans, SIL OFL 1.1).
 
 ## Korrekturen (24.12.2026)
 Aus dem Prüfbericht „pod4gov App: Ergebnis Schritt 1“ übernommen: 12 Feed-Adressen korrigiert bzw. ergänzt, „Der Podcast zum Zensus 2022“ durch „StatGespräch“ (destatis.de) ersetzt, 9 Einträge mit defektem Feed ausgeblendet (`data/ausgeblendet.json`, nicht in der Liste, aber zur Nachverfolgung erhalten).
