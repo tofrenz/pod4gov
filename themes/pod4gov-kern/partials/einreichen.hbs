@@ -1,0 +1,37 @@
+    <dialog class="kern-dialog einreichen" id="podcast-einreichen" aria-labelledby="einreichen-h">
+        <form class="einreichen__form" action="{{@website.url}}/podcast-einreichen.php" method="post">
+            <header class="kern-dialog__header">
+                <h2 class="kern-title kern-title--large" id="einreichen-h">Podcast einreichen</h2>
+                <button type="button" class="kern-btn kern-btn--tertiary" data-einreichen-zu>
+                    <span class="kern-icon kern-icon--close" aria-hidden="true"></span><span class="kern-label kern-sr-only">Schließen</span>
+                </button>
+            </header>
+            <section class="kern-dialog__body">
+                <div class="einreichen__meldung" data-meldung role="status" tabindex="-1"></div>
+                <div class="einreichen__felder" data-felder>
+                    <p class="kern-body">Es fehlt ein Podcast aus der oder für die öffentliche Verwaltung? Alle drei Angaben sind nötig.</p>
+                    <div class="kern-form-input">
+                        <label class="kern-label" for="einreichen-webseite">Webseite des Podcasts</label>
+                        <div class="kern-hint" id="einreichen-webseite-hinweis">Zum Beispiel https://beispiel.de/podcast</div>
+                        <input class="kern-form-input__input" id="einreichen-webseite" name="webseite" type="url" inputmode="url" maxlength="500" autocomplete="off" autocapitalize="none" spellcheck="false" required aria-describedby="einreichen-webseite-hinweis">
+                    </div>
+                    <div class="kern-form-input">
+                        <label class="kern-label" for="einreichen-feed">RSS-Feed</label>
+                        <div class="kern-hint" id="einreichen-feed-hinweis">Adresse des Feeds, nicht die Seite bei Spotify oder Apple Podcasts</div>
+                        <input class="kern-form-input__input" id="einreichen-feed" name="feed" type="url" inputmode="url" maxlength="500" autocomplete="off" autocapitalize="none" spellcheck="false" required aria-describedby="einreichen-feed-hinweis">
+                    </div>
+                    <div class="kern-form-input">
+                        <label class="kern-label" for="einreichen-email">Deine E-Mail-Adresse</label>
+                        <div class="kern-hint" id="einreichen-email-hinweis">Nur für Rückfragen, wird nicht veröffentlicht</div>
+                        <input class="kern-form-input__input" id="einreichen-email" name="email" type="email" inputmode="email" maxlength="254" autocomplete="email" autocapitalize="none" spellcheck="false" required aria-describedby="einreichen-email-hinweis">
+                    </div>
+                    <div class="einreichen__falle" aria-hidden="true"><label for="einreichen-nachricht">Dieses Feld bitte leer lassen</label><input id="einreichen-nachricht" name="nachricht" type="text" tabindex="-1" autocomplete="off"></div>
+                    <p class="kern-body kern-body--small">Die Angaben werden per E-Mail an pod4gov geschickt und nur zur Bearbeitung des Vorschlags verwendet. Mehr dazu in der <a class="kern-link" href="{{@website.url}}/datenschutzerklaerung.html#dsg-contact">Datenschutzerklärung</a>.</p>
+                </div>
+            </section>
+            <footer class="kern-dialog__footer">
+                <button type="button" class="kern-btn kern-btn--secondary" data-einreichen-zu><span class="kern-label">Abbrechen</span></button>
+                <button type="submit" class="kern-btn kern-btn--primary"><span class="kern-label">Podcast einreichen</span></button>
+            </footer>
+        </form>
+    </dialog>

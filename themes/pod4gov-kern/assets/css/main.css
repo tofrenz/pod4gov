@@ -150,3 +150,17 @@ html[data-kern-theme="dark"] .card__ep,html[data-kern-theme="dark"] .podcast-tab
 .podcast-table tr.is-paused>*{opacity:.5;filter:grayscale(1)}
 /* Hervorgehobene Karte (HERVORGEHOBEN in data/build.py): dünner orangener Rahmen */
 .card.is-highlight,html[data-kern-theme="dark"] .card.is-highlight{border:2px solid var(--amber)}
+
+/* Podcast einreichen: Button (nur auf der Seite Podcast-Liste) und Formular */
+.einreichen-aufruf{display:none;margin:1rem 0}
+.page-podcast-liste .einreichen-aufruf{display:block}
+.einreichen{width:min(40rem,calc(100vw - 2rem));max-height:calc(100dvh - 2rem);box-sizing:border-box}
+.einreichen__form{margin:0}
+.einreichen__felder{display:flex;flex-direction:column;gap:1rem;width:100%}
+.einreichen__felder[hidden],.einreichen [type=submit][hidden]{display:none}
+.einreichen__felder p{margin:0}
+.einreichen__meldung{width:100%}
+.einreichen__meldung:empty{display:none}
+.einreichen__falle{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+/* ohne JavaScript öffnet der Button das Formular als Sprungziel */
+html:not(.js-einreichen) .einreichen:target{display:block;position:fixed;inset:1rem;margin:auto;height:fit-content;overflow:auto;z-index:20}
