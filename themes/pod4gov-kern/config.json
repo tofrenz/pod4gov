@@ -145,7 +145,7 @@
     {
       "name": "feedCurationUrl",
       "label": "Feed 2: URL",
-      "value": "https://feeds.fyyd.de/tofrenz/pod4gov-kuration",
+      "value": "https://app.pod4gov.de/kuration.xml",
       "type": "text",
       "group": "Feed 2"
     },

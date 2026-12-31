@@ -8,4 +8,4 @@ https://feeds.fyyd.de/tofrenz/collections/pod4gov-sammlung/feed.xml
 
 ## Podcastkuration abonnieren
 Dieser Feed beinhaltet einzelne Episoden anderer Podcasts, in denen Themen rund um die Verwaltung besprochen werden.
-https://feeds.fyyd.de/tofrenz/pod4gov-kuration
+https://app.pod4gov.de/kuration.xml
