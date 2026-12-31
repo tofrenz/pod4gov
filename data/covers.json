@@ -38,7 +38,7 @@
  "Im Fokus - Der ZFK-Podcast": "https://images.podigee-cdn.net/0x,sLaEUFcRArfM26eyBOkVhkjwlTdSXmXoYGxGCaRQEiT0=/https://main.podigee-cdn.net/uploads/u54549/95b54d09-b6d3-4ad4-99eb-6e85b7e493eb.png",
  "Killed in Action - Der Fall von Kabul": "https://images.ndr.de/image/34a1b3e0-ac3c-48ef-ba78-21b562effefc/AAABlPOloCI/AAABnSStX0g/1x1-big/podcastbild478.jpg?overlay=a39befe7-da38-4309-9411-ff1f6ea1391e&overlayModificationDate=AAABl3iVc2c&width=3000",
  "Kleinstadtniveau - Behördenkommunikation in 2026": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/21162726/21162726-1751959845287-339ebb16aabd7.jpg",
- "KOMMUNAL - Der Podcast für Kommunalpolitiker": "https://images.podigee-cdn.net/0x,swrtnThhHTo7v_ox0ROcQtDFq_tO-mJ1B0Pbb6Y9EAKc=/https://main.podigee-cdn.net/uploads/u12343/6b76f10a-472e-4b6d-a865-a52d251128a0.png",
+ "KOMMUNALPerspektive": "https://images.podigee-cdn.net/0x,swrtnThhHTo7v_ox0ROcQtDFq_tO-mJ1B0Pbb6Y9EAKc=/https://main.podigee-cdn.net/uploads/u12343/6b76f10a-472e-4b6d-a865-a52d251128a0.png",
  "kommunal-konkret": "https://i1.sndcdn.com/avatars-z3gT07s17yw3n8tA-w2ygmA-original.jpg",
  "Kommunale Digitalisierung": "https://files.pdcstrcdn.de/a/vnoh65/i/959354/f/podcast_logo_1(3).jpg",
  "Kommunalpolitik verstehen": "https://lcdn.letscast.fm/media/podcast/dc183846/artwork-3000x3000.png?t=1663078484",
@@ -111,5 +111,17 @@
  "NXTGEN Podcast | Die Stimme der Einsatzkräfte": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47277202/ddc48bfb39bf06d7.jpg",
  "Im Krisenmodus": "https://cdn.julephosting.de/podcasts/569-so-fuhlt-sich-krieg-an/569_cover.jpg?v=10",
  "Bits & Bratwurst": "https://images.podigee-cdn.net/0x,sd51Mj1fs8idw4CEHjrNsMe05_7e35QatBM9BAWW5zNw=/https://main.podigee-cdn.net/uploads/u83437/57a27a84-f5c8-4057-a88a-d7e74b6cb329.jpg",
- "KGSt-Kommunal-WG": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/39915970/223d5cd298c99afa.png"
+ "KGSt-Kommunal-WG": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/39915970/223d5cd298c99afa.png",
+ "Der Bürgermeister-Podcast": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47127704/54d06238f94ce99a.jpg",
+ "Faxen an der Volme | Der Rathaus-Podcast der Stadt Hagen": "https://images.podigee-cdn.net/0x,spCID4wGSr6j5Cvdmu463R9Z73D6nkYJQ24LDSa150MI=/https://main.podigee-cdn.net/uploads/u60917/21630a76-3255-45a1-92d1-56c9699cee19.png",
+ "STADT - WERK - FLUSS": "https://images.podigee-cdn.net/0x,s7MADXfS6_1xjp_mDbOX23yTLw4xSmuX3V3PU7bXfABM=/https://main.podigee-cdn.net/uploads/u4547/9b1ee1aa-bf80-41db-8323-f9c4a090bdef.jpg",
+ "Filterkaffee & Faxgeräte - der Karrierepodcast der Stadtverwaltung Essen": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/42990350/42990350-1774447226981-9a2cbb3aa0c39.jpg",
+ "LOsreden - Der Stadtpodcast aus Limbach-Oberfrohna": "https://images.podigee-cdn.net/0x,swyXK30o7Gx-aFTauutRyXdwY9mH4u0XbC9i2qIM30Jo=/https://main.podigee-cdn.net/uploads/u78860/819e5b82-5b61-462d-be02-5c49cbe4f70c.png",
+ "blickpunkt personal": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/28688774/28688774-1746420550996-497ceb198bbb4.jpg",
+ "Gude Hanau – der Stadt-Podcast": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41387262/41387262-1758267482432-d5353ebf875e3.jpg",
+ "INSIDE Stadt Köln": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/44246888/44246888-1756273214249-57819d583f9bb.jpg",
+ "PolizeiFunk – Der Podcast der Polizei Sachsen": "https://images.podigee-cdn.net/0x,s_cxyuPSAkHgVltzV2vzK7LM4AUdQjRuD-u25d-Jd18I=/https://main.podigee-cdn.net/uploads/u47847/28485df1-e39f-4ee8-801c-3aaa08ee3722.jpg",
+ "Kommissar Danger - Podcast der Polizei NRW": "https://images.podigee-cdn.net/0x,sL3CnvRWCO_Q9LeyKstdZ5eM8Japh17CTO9tHH_zpguo=/https://main.podigee-cdn.net/uploads/u15495/bd812cce-48a7-44ed-bc11-7e2f2d976966.jpg",
+ "Der Kommunen-Podcast – Rebellion im Aktenschrank": "https://images.podigee-cdn.net/0x,sZPGl8m3wIOVp3VgM14QXq6NEuhdshI7ZyhNzoeUsWnM=/https://main.podigee-cdn.net/uploads/u40440/2e5195df-8f29-481a-9713-fa8a955bd553.jpg",
+ "AMTLICH!": "https://megaphone.imgix.net/podcasts/bd559ba0-3527-11ee-8766-6ff3a512576e/image/Amtlich-Flurfunk_Cover_3000x3000.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
 }

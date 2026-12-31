@@ -193,7 +193,7 @@
    "feed": "https://anchor.fm/s/7ebc5858/podcast/rss",
    "status": "ok"
   },
-  "KOMMUNAL - Der Podcast für Kommunalpolitiker": {
+  "KOMMUNALPerspektive": {
    "feed": "https://kommunal.podigee.io/feed/mp3",
    "status": "ok"
   },
@@ -459,6 +459,54 @@
   },
   "KGSt-Kommunal-WG": {
    "feed": "https://anchor.fm/s/ee838648/podcast/rss",
+   "status": "ok"
+  },
+  "Der Bürgermeister-Podcast": {
+   "feed": "https://anchor.fm/s/1197fc1e0/podcast/rss",
+   "status": "ok"
+  },
+  "Faxen an der Volme | Der Rathaus-Podcast der Stadt Hagen": {
+   "feed": "https://faxenandervolme.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "STADT - WERK - FLUSS": {
+   "feed": "https://swt-audioblog.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "Filterkaffee & Faxgeräte - der Karrierepodcast der Stadtverwaltung Essen": {
+   "feed": "https://anchor.fm/s/100d6a7f8/podcast/rss",
+   "status": "ok"
+  },
+  "LOsreden - Der Stadtpodcast aus Limbach-Oberfrohna": {
+   "feed": "https://losreden-podcast.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "blickpunkt personal": {
+   "feed": "https://anchor.fm/s/ab982ed8/podcast/rss",
+   "status": "ok"
+  },
+  "Gude Hanau – der Stadt-Podcast": {
+   "feed": "https://anchor.fm/s/f74889b8/podcast/rss",
+   "status": "ok"
+  },
+  "INSIDE Stadt Köln": {
+   "feed": "https://anchor.fm/s/10853fb20/podcast/rss",
+   "status": "ok"
+  },
+  "PolizeiFunk – Der Podcast der Polizei Sachsen": {
+   "feed": "https://polizeifunk.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "Kommissar Danger - Podcast der Polizei NRW": {
+   "feed": "https://kommissardangernrw.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "Der Kommunen-Podcast – Rebellion im Aktenschrank": {
+   "feed": "https://kommunenpodcast.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "AMTLICH!": {
+   "feed": "https://feeds.megaphone.fm/amtlich",
    "status": "ok"
   }
  }
