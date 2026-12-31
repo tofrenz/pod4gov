@@ -2,7 +2,7 @@
 
 Statische Neuauflage von [pod4gov.de](https://pod4gov.de) („Podcasts für die Verwaltung“) mit dem Static-CMS [Publii](https://getpublii.com) und einem Theme auf Basis von [KERN-UX](https://kern-ux.de). Die Seite bietet:
 
-1. **Startseite** mit den beiden Feeds „Podcastsammlung“ und „Podcastkuration“ (Podcastsammlung bei fyyd, Podcastkuration unter https://app.pod4gov.de/kuration.xml, per Theme-Einstellung änderbar).
+1. **Startseite** mit den beiden Feeds „Podcastsammlung“ und „Podcastkuration“ (https://app.pod4gov.de/sammlung.xml und https://app.pod4gov.de/kuration.xml, per Theme-Einstellung änderbar).
 2. **Seite „Podcast-Liste“**: alphabetisch sortierte Tabelle mit Name, Webseite, Feed und Kategorie (130 Einträge, Stand 31.12.2026), dazu A–Z-Register und Kategorie-Filter (kleines JavaScript, `assets/js/site.js`).
 
 Startseite mit Hero-Bild, Feed-Karten (inkl. „URL kopieren“) und Bildband.

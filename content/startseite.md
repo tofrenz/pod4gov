@@ -4,7 +4,7 @@ Podcasts für die Verwaltung. pod4gov bietet zwei Feeds zum Abonnieren und eine 
 
 ## Podcastsammlung abonnieren
 Dieser Feed beinhaltet alle Podcasts dieses Verzeichnisses. Damit habt ihr immer die aktuellsten Folgen aller Verwaltungspodcasts in eurem bevorzugten Podcastplayer.
-https://feeds.fyyd.de/tofrenz/collections/pod4gov-sammlung/feed.xml
+https://app.pod4gov.de/sammlung.xml
 
 ## Podcastkuration abonnieren
 Dieser Feed beinhaltet einzelne Episoden anderer Podcasts, in denen Themen rund um die Verwaltung besprochen werden.

@@ -124,7 +124,7 @@
     {
       "name": "feedAllUrl",
       "label": "Feed 1: URL",
-      "value": "https://feeds.fyyd.de/tofrenz/collections/pod4gov-sammlung/feed.xml",
+      "value": "https://app.pod4gov.de/sammlung.xml",
       "type": "text",
       "group": "Feed 1"
     },
