@@ -516,6 +516,10 @@
   "Radio CityLAB Berlin": {
    "feed": "https://radiocitylab.podigee.io/feed/mp3",
    "status": "ok"
+  },
+  "Landtagsrevue": {
+   "feed": "https://landtagsrevue.de/feed/mp3/",
+   "status": "ok"
   }
  }
 }
