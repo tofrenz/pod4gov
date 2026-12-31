@@ -512,6 +512,10 @@
   "Verwaltung.Digital.Insights.": {
    "feed": "https://verwaltungdigitalinsights-vitako-podcast.podigee.io/feed/mp3",
    "status": "ok"
+  },
+  "Radio CityLAB Berlin": {
+   "feed": "https://radiocitylab.podigee.io/feed/mp3",
+   "status": "ok"
   }
  }
 }
