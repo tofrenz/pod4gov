@@ -508,6 +508,10 @@
   "AMTLICH!": {
    "feed": "https://feeds.megaphone.fm/amtlich",
    "status": "ok"
+  },
+  "Verwaltung.Digital.Insights.": {
+   "feed": "https://verwaltungdigitalinsights-vitako-podcast.podigee.io/feed/mp3",
+   "status": "ok"
   }
  }
 }
