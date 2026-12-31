@@ -456,6 +456,10 @@
   "Bits & Bratwurst": {
    "feed": "https://bits-und-bratwurst.podigee.io/feed/mp3",
    "status": "ok"
+  },
+  "KGSt-Kommunal-WG": {
+   "feed": "https://anchor.fm/s/ee838648/podcast/rss",
+   "status": "ok"
   }
  }
 }
