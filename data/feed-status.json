@@ -1,5 +1,5 @@
 {
- "letzte_pruefung": "2026-12-25",
+ "letzte_pruefung": "2027-01-01",
  "feeds": {
   "111 Kilometer Akten. Der offizielle Podcast des Stasi-Unterlagen-Archivs": {
    "feed": "https://anchor.fm/s/19f6b7c4/podcast/rss",
@@ -7,6 +7,10 @@
   },
   "17 Ohm": {
    "feed": "https://17ohm.bos-bamberg.de/feed/m4a/",
+   "status": "ok"
+  },
+  "AMTLICH!": {
+   "feed": "https://feeds.megaphone.fm/amtlich",
    "status": "ok"
   },
   "Auf eine weiß-blaue Tasse": {
@@ -45,6 +49,14 @@
    "feed": "https://gesellschaft.podcaster.de/4transfer.rss",
    "status": "ok"
   },
+  "Bits & Bratwurst": {
+   "feed": "https://bits-und-bratwurst.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "blickpunkt personal": {
+   "feed": "https://anchor.fm/s/ab982ed8/podcast/rss",
+   "status": "ok"
+  },
   "BordFunk - Der (militärische) Podcast": {
    "feed": "https://anchor.fm/s/f893981c/podcast/rss",
    "status": "ok"
@@ -61,12 +73,20 @@
    "feed": "https://podcast.d-64.org/feed/m4a/",
    "status": "ok"
   },
+  "Der Bürgermeister-Podcast": {
+   "feed": "https://anchor.fm/s/1197fc1e0/podcast/rss",
+   "status": "ok"
+  },
   "Der Friedberg Podcast": {
    "feed": "https://anchor.fm/s/f3e6172c/podcast/rss",
    "status": "ok"
   },
   "Der Grundschulverband e. V.": {
    "feed": "https://letscast.fm/podcasts/der-grundschulverband-e-v-ec176cc2/feed",
+   "status": "ok"
+  },
+  "Der Kommunen-Podcast – Rebellion im Aktenschrank": {
+   "feed": "https://kommunenpodcast.podigee.io/feed/mp3",
    "status": "ok"
   },
   "Der pOTTcast vom OTT Hamburg - Verwaltung weiter denken": {
@@ -125,6 +145,14 @@
    "feed": "https://hansewerk.podigee.io/feed/mp3",
    "status": "ok"
   },
+  "Faxen an der Volme | Der Rathaus-Podcast der Stadt Hagen": {
+   "feed": "https://faxenandervolme.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "Filterkaffee & Faxgeräte - der Karrierepodcast der Stadtverwaltung Essen": {
+   "feed": "https://anchor.fm/s/100d6a7f8/podcast/rss",
+   "status": "ok"
+  },
   "Funkdisziplin – der Bundespolizei-Podcast": {
    "feed": "https://funkdisziplin.podigee.io/feed/mp3",
    "status": "ok"
@@ -153,6 +181,10 @@
    "feed": "https://anchor.fm/s/312e72b0/podcast/rss",
    "status": "ok"
   },
+  "Gude Hanau – der Stadt-Podcast": {
+   "feed": "https://anchor.fm/s/f74889b8/podcast/rss",
+   "status": "ok"
+  },
   "Happy Lehrer": {
    "feed": "https://happy-lehrer.podigee.io/feed/mp3",
    "status": "ok"
@@ -165,6 +197,10 @@
    "feed": "https://2jxqpe.podcaster.de/imeinsatz.rss",
    "status": "ok"
   },
+  "Im Fokus - Der ZFK-Podcast": {
+   "feed": "https://im-fokus-zfk-podcast.podigee.io/feed/mp3",
+   "status": "ok"
+  },
   "Im Krisenmodus": {
    "feed": "https://cdn.julephosting.de/podcasts/569-so-fuhlt-sich-krieg-an/feed.rss",
    "status": "ok"
@@ -173,8 +209,8 @@
    "feed": "https://bayern-innovativ.podigee.io/feed/mp3",
    "status": "ok"
   },
-  "Im Fokus - Der ZFK-Podcast": {
-   "feed": "https://im-fokus-zfk-podcast.podigee.io/feed/mp3",
+  "INSIDE Stadt Köln": {
+   "feed": "https://anchor.fm/s/10853fb20/podcast/rss",
    "status": "ok"
   },
   "Justitias Töchter. Der Podcast zu feministischer Rechtspolitik": {
@@ -185,6 +221,10 @@
    "feed": "https://anchor.fm/s/114fc4080/podcast/rss",
    "status": "ok"
   },
+  "KGSt-Kommunal-WG": {
+   "feed": "https://anchor.fm/s/ee838648/podcast/rss",
+   "status": "ok"
+  },
   "Killed in Action - Der Fall von Kabul": {
    "feed": "https://www.ndr.de/podcast/podcast4574.xml",
    "status": "ok"
@@ -193,8 +233,8 @@
    "feed": "https://anchor.fm/s/7ebc5858/podcast/rss",
    "status": "ok"
   },
-  "KOMMUNALPerspektive": {
-   "feed": "https://kommunal.podigee.io/feed/mp3",
+  "Kommissar Danger - Podcast der Polizei NRW": {
+   "feed": "https://kommissardangernrw.podigee.io/feed/mp3",
    "status": "ok"
   },
   "kommunal-konkret": {
@@ -205,12 +245,20 @@
    "feed": "https://vnoh65.podcaster.de/KommunaleDigitalisierung.rss",
    "status": "ok"
   },
+  "KOMMUNALPerspektive": {
+   "feed": "https://kommunal.podigee.io/feed/mp3",
+   "status": "ok"
+  },
   "Kommunalpolitik verstehen": {
    "feed": "https://letscast.fm/podcasts/kommunalpolitik-verstehen-860ef335/feed",
    "status": "ok"
   },
   "kreuznachgehört": {
    "feed": "https://kreuznachgehoert.de/feed/mp3/",
+   "status": "ok"
+  },
+  "Landtagsrevue": {
+   "feed": "https://landtagsrevue.de/feed/mp3/",
    "status": "ok"
   },
   "Laufteam Bundeswehr und Reservisten": {
@@ -223,7 +271,8 @@
   },
   "Lehrer-Talk": {
    "feed": "https://lehrer-talk.de/feed/mp3/",
-   "status": "ok"
+   "status": "unklar",
+   "grund": "timed out"
   },
   "Lehreranstalt": {
    "feed": "https://feeds.castos.com/3g90x",
@@ -247,6 +296,10 @@
   },
   "Logbuch:Netzpolitik": {
    "feed": "https://feeds.metaebene.me/lnp/m4a",
+   "status": "ok"
+  },
+  "LOsreden - Der Stadtpodcast aus Limbach-Oberfrohna": {
+   "feed": "https://losreden-podcast.podigee.io/feed/mp3",
    "status": "ok"
   },
   "Louis Tactical Grounds": {
@@ -317,12 +370,20 @@
    "feed": "https://feeds.soundcloud.com/users/soundcloud:users:496436160/sounds.rss",
    "status": "ok"
   },
+  "PolizeiFunk – Der Podcast der Polizei Sachsen": {
+   "feed": "https://polizeifunk.podigee.io/feed/mp3",
+   "status": "ok"
+  },
   "Proud to Be Public Sector": {
    "feed": "https://anchor.fm/s/d8a98700/podcast/rss",
    "status": "ok"
   },
   "Public Pulse – der Podcast rund um die digitale Zukunft der Verwaltung": {
    "feed": "https://public-pulse.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "Radio CityLAB Berlin": {
+   "feed": "https://radiocitylab.podigee.io/feed/mp3",
    "status": "ok"
   },
   "Radio Dreyeckland": {
@@ -359,6 +420,10 @@
   },
   "SPRIND – der Podcast der Bundesagentur für Sprunginnovationen": {
    "feed": "https://sprind.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "STADT - WERK - FLUSS": {
+   "feed": "https://swt-audioblog.podigee.io/feed/mp3",
    "status": "ok"
   },
   "StatGespräch": {
@@ -399,6 +464,10 @@
   },
   "Urbane Daten in vernetzten Städten und Regionen": {
    "feed": "https://feedpress.me/urbane-daten-in-vernetzen-staedten-und-regionen",
+   "status": "ok"
+  },
+  "Verwaltung.Digital.Insights.": {
+   "feed": "https://verwaltungdigitalinsights-vitako-podcast.podigee.io/feed/mp3",
    "status": "ok"
   },
   "Vordenker by Open Innovation City": {
@@ -451,74 +520,6 @@
   },
   "Zwischenruf - Der politikwissenschaftliche Podcast rund ums Parlament": {
    "feed": "https://zwischenruf.podigee.io/feed/mp3",
-   "status": "ok"
-  },
-  "Bits & Bratwurst": {
-   "feed": "https://bits-und-bratwurst.podigee.io/feed/mp3",
-   "status": "ok"
-  },
-  "KGSt-Kommunal-WG": {
-   "feed": "https://anchor.fm/s/ee838648/podcast/rss",
-   "status": "ok"
-  },
-  "Der Bürgermeister-Podcast": {
-   "feed": "https://anchor.fm/s/1197fc1e0/podcast/rss",
-   "status": "ok"
-  },
-  "Faxen an der Volme | Der Rathaus-Podcast der Stadt Hagen": {
-   "feed": "https://faxenandervolme.podigee.io/feed/mp3",
-   "status": "ok"
-  },
-  "STADT - WERK - FLUSS": {
-   "feed": "https://swt-audioblog.podigee.io/feed/mp3",
-   "status": "ok"
-  },
-  "Filterkaffee & Faxgeräte - der Karrierepodcast der Stadtverwaltung Essen": {
-   "feed": "https://anchor.fm/s/100d6a7f8/podcast/rss",
-   "status": "ok"
-  },
-  "LOsreden - Der Stadtpodcast aus Limbach-Oberfrohna": {
-   "feed": "https://losreden-podcast.podigee.io/feed/mp3",
-   "status": "ok"
-  },
-  "blickpunkt personal": {
-   "feed": "https://anchor.fm/s/ab982ed8/podcast/rss",
-   "status": "ok"
-  },
-  "Gude Hanau – der Stadt-Podcast": {
-   "feed": "https://anchor.fm/s/f74889b8/podcast/rss",
-   "status": "ok"
-  },
-  "INSIDE Stadt Köln": {
-   "feed": "https://anchor.fm/s/10853fb20/podcast/rss",
-   "status": "ok"
-  },
-  "PolizeiFunk – Der Podcast der Polizei Sachsen": {
-   "feed": "https://polizeifunk.podigee.io/feed/mp3",
-   "status": "ok"
-  },
-  "Kommissar Danger - Podcast der Polizei NRW": {
-   "feed": "https://kommissardangernrw.podigee.io/feed/mp3",
-   "status": "ok"
-  },
-  "Der Kommunen-Podcast – Rebellion im Aktenschrank": {
-   "feed": "https://kommunenpodcast.podigee.io/feed/mp3",
-   "status": "ok"
-  },
-  "AMTLICH!": {
-   "feed": "https://feeds.megaphone.fm/amtlich",
-   "status": "ok"
-  },
-  "Verwaltung.Digital.Insights.": {
-   "feed": "https://verwaltungdigitalinsights-vitako-podcast.podigee.io/feed/mp3",
-   "status": "ok"
-  },
-  "Radio CityLAB Berlin": {
-   "feed": "https://radiocitylab.podigee.io/feed/mp3",
-   "status": "ok"
-  },
-  "Landtagsrevue": {
-   "feed": "https://landtagsrevue.de/feed/mp3/",
    "status": "ok"
   }
  }
