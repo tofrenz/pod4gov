@@ -1,0 +1,39 @@
+<section class="section" id="anhoeren" aria-labelledby="anhoeren-h">
+    <div class="kern-container">
+        <h2 id="anhoeren-h" class="kern-heading-large">Gleich reinhören</h2>
+        <noscript><p class="kern-body">Der Player braucht JavaScript. Die beiden Feeds oben funktionieren auch ohne.</p></noscript>
+        <div class="players">
+            <section class="player" id="player-sammlung" data-player="sammlung" data-quelle="{{@website.url}}/podcast-player.php" aria-labelledby="player-sammlung-h">
+                <div class="player__kopf"><h3 class="kern-heading-medium" id="player-sammlung-h">Podcastsammlung</h3><p class="kern-body">Die neueste Folge aus zehn Podcasts der Liste</p></div>
+                <p class="kern-body player__status" data-status role="status"></p>
+            </section>
+            <section class="player" id="player-kuration" data-player="kuration" data-quelle="{{@website.url}}/podcast-player.php" aria-labelledby="player-kuration-h">
+                <div class="player__kopf"><h3 class="kern-heading-medium" id="player-kuration-h">Podcastkuration</h3><p class="kern-body">Die zuletzt ausgewählten Folgen</p></div>
+                <p class="kern-body player__status" data-status role="status"></p>
+            </section>
+        </div>
+    </div>
+</section>
+<template id="player-vorlage">
+    <audio data-t="audio" preload="none"></audio>
+    <div class="player__jetzt">
+        <div class="player__cover" data-t="cover" aria-hidden="true"></div>
+        <div class="player__info"><p class="kern-body player__podcast" data-t="podcast"></p><h4 class="kern-title player__titel" data-t="titel"></h4><p class="kern-body" data-t="meta"></p><p class="kern-body player__kapitel" data-t="aktuell" hidden></p></div>
+    </div>
+    <div class="player__bedienung">
+        <div><input type="range" data-t="position" min="0" max="0" value="0" step="1" aria-label="Position in der Folge"><div class="player__zeiten kern-body"><span data-t="jetzt"></span><span data-t="rest"></span></div></div>
+        <div class="player__reihe"><button type="button" class="player__knopf player__knopf--start" data-t="start"></button><button type="button" class="player__knopf" data-t="zurueck" aria-label="−15 s: 15 Sekunden zurück">−15 s</button><button type="button" class="player__knopf" data-t="vor" aria-label="+30 s: 30 Sekunden vor">+30 s</button></div>
+        <div class="player__reihe" data-t="kapitelknoepfe"><button type="button" class="player__knopf" data-t="kapitelzurueck">Voriges Kapitel</button><button type="button" class="player__knopf" data-t="kapitelvor">Nächstes Kapitel</button></div>
+        <div class="player__reihe"><label class="player__feld">Tempo <select data-t="tempo"><option value="0.5">0,5×</option><option value="0.75">0,75×</option><option value="1" selected>1×</option><option value="1.25">1,25×</option><option value="1.5">1,5×</option><option value="1.75">1,75×</option><option value="2">2×</option></select></label><button type="button" class="player__knopf" data-t="stumm"></button><input type="range" class="player__laut" data-t="laut" min="0" max="1" step="0.05" value="1" aria-label="Lautstärke"></div>
+    </div>
+    <p class="player__fehler kern-body" data-t="fehler" role="alert" hidden>Diese Folge lässt sich gerade nicht abspielen. Versuche es noch einmal oder öffne die Seite der Folge.</p>
+    <p class="player__hinweis kern-body kern-body--small">Erst beim Abspielen werden Ton und Cover direkt vom Anbieter geladen (<span data-t="anbieter"></span>). Er erhält dabei deine IP-Adresse. Die Hörposition bleibt in deinem Browser.</p>
+    <div class="player__mehr">
+        <details><summary data-t="folgentitel">Folgen</summary><ol class="player__liste" data-t="folgen"></ol></details>
+        <details data-t="kapitelbereich"><summary data-t="kapiteltitel">Kapitel</summary><ol class="player__liste player__liste--zeit" data-t="kapitel"></ol></details>
+        <details data-t="transkriptbereich"><summary>Transkript</summary><label class="player__feld">Im Transkript suchen <input type="search" data-t="suche"></label><p class="kern-body" data-t="transkriptstatus" role="status"></p><ol class="player__liste player__liste--zeit player__transkript" data-t="transkript" hidden></ol></details>
+        <details><summary>Beschreibung</summary><p class="kern-body player__text" data-t="text"></p></details>
+        <details><summary>Teilen und herunterladen</summary><div class="player__reihe"><button type="button" class="player__knopf" data-t="kopieren">Link ab dieser Stelle kopieren</button><a class="player__knopf" data-t="datei" rel="noopener">Audiodatei öffnen</a><a class="player__knopf" data-t="seite" rel="noopener">Seite der Folge</a></div><p class="kern-body" data-t="kopiert" role="status"></p></details>
+    </div>
+</template>
+<script src="{{@website.assetsUrl}}/js/player.js?v=1" defer></script>
