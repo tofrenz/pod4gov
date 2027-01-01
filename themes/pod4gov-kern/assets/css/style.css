@@ -215,7 +215,4 @@ html[data-kern-theme="dark"] .section .player .player__fehler{border-color:#ff9d
 .player__liste--zeit button{grid-template-columns:4rem minmax(0,1fr)}
 .player__transkript{max-height:20rem;overflow:auto;border:1px solid var(--line);border-radius:.375rem;margin-top:.5rem}
 .player__transkript button{border-top:0;padding-block:.4rem}
-.player__folgen{border-top:1px solid var(--line);padding-top:1rem}
-.player__folgen h4{margin-bottom:.5rem}
-.player__folgen .player__knopf{margin-top:.75rem;width:100%}
 @media(max-width:30rem){.player__knopf--start{flex-basis:100%}.player__reihe>.player__knopf:not(.player__knopf--start){flex:1 0 auto}}

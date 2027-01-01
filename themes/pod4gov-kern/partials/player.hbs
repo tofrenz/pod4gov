@@ -29,11 +29,11 @@
     <p class="player__fehler kern-body" data-t="fehler" role="alert" hidden>Diese Folge lässt sich gerade nicht abspielen. Versuche es noch einmal oder öffne die Seite der Folge.</p>
     <p class="player__hinweis kern-body kern-body--small">Erst beim Abspielen werden Ton und Cover direkt vom Anbieter geladen (<span data-t="anbieter"></span>). Er erhält dabei deine IP-Adresse. Die Hörposition bleibt in deinem Browser.</p>
     <div class="player__mehr">
+        <details><summary data-t="folgentitel">Folgen</summary><ol class="player__liste" data-t="folgen"></ol></details>
         <details data-t="kapitelbereich"><summary data-t="kapiteltitel">Kapitel</summary><ol class="player__liste player__liste--zeit" data-t="kapitel"></ol></details>
         <details data-t="transkriptbereich"><summary>Transkript</summary><label class="player__feld">Im Transkript suchen <input type="search" data-t="suche"></label><p class="kern-body" data-t="transkriptstatus" role="status"></p><ol class="player__liste player__liste--zeit player__transkript" data-t="transkript" hidden></ol></details>
         <details><summary>Beschreibung</summary><p class="kern-body player__text" data-t="text"></p></details>
         <details><summary>Teilen und herunterladen</summary><div class="player__reihe"><button type="button" class="player__knopf" data-t="kopieren">Link ab dieser Stelle kopieren</button><a class="player__knopf" data-t="datei" rel="noopener">Audiodatei öffnen</a><a class="player__knopf" data-t="seite" rel="noopener">Seite der Folge</a></div><p class="kern-body" data-t="kopiert" role="status"></p></details>
     </div>
-    <div class="player__folgen"><h4 class="kern-title" data-t="folgentitel">Folgen</h4><ol class="player__liste" data-t="folgen"></ol><button type="button" class="player__knopf" data-t="alle">Alle Folgen zeigen</button></div>
 </template>
 <script src="{{@website.assetsUrl}}/js/player.js?v=1" defer></script>

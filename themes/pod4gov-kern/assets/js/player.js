@@ -3,7 +3,7 @@
 (function(){
   var vorlage=document.getElementById('player-vorlage'),bereiche=document.querySelectorAll('[data-player]');
   if(!vorlage||!bereiche.length)return;
-  var SPEICHER='pod4gov-player',SICHTBAR=5,alle=[];
+  var SPEICHER='pod4gov-player',alle=[];
   var PFADE={start:'M8 5v14l11-7z',pause:'M6 5h4v14H6zM14 5h4v14h-4z',ton:'M3 9v6h4l5 5V4L7 9zM16 7.5v9a5 5 0 0 0 0-9z',stumm:'M3 9v6h4l5 5V4L7 9zM15 9.4 16.4 8 19 10.6 21.6 8 23 9.4 20.4 12 23 14.6 21.6 16 19 13.4 16.4 16 15 14.6 17.6 12z'};
 
   function symbol(name){
@@ -56,7 +56,7 @@
       T.kapitelbereich.hidden=T.kapitelknoepfe.hidden=!f.kapitel.length;T.kapiteltitel.textContent='Kapitel ('+f.kapitel.length+')';
       zeilen(T.kapitel,f.kapitel,function(k){return [el('span','player__zeit',uhr(k.start)),el('span','',k.titel)]},function(n){springen(f.kapitel[n].start);abspielen()});
       absaetze=[];T.transkriptbereich.hidden=!f.transkript;T.transkriptbereich.open=false;T.transkript.hidden=true;T.transkript.replaceChildren();T.transkriptstatus.textContent='';T.suche.value='';
-      Array.from(T.folgen.children).forEach(function(li,n){li.firstChild.setAttribute('aria-current',n===i);if(n===i)li.hidden=false});
+      Array.from(T.folgen.children).forEach(function(li,n){li.firstChild.setAttribute('aria-current',n===i)});
       anzeigen();knoepfe();
     }
     function laden(){
@@ -146,9 +146,7 @@
       teil.querySelectorAll('[data-t]').forEach(function(e){T[e.dataset.t]=e});
       a=T.audio;folgen=daten;
       zeilen(T.folgen,folgen,function(f){var t=el('span');t.append(el('span','player__podcast',f.podcast),el('span','player__folge',f.titel));return [symbol('start'),t,el('span','player__zeit',f.dauer?uhr(f.dauer):'')]},function(i){if(i===nr)umschalten();else{waehlen(i);abspielen()}});
-      Array.from(T.folgen.children).forEach(function(li,i){li.hidden=i>=SICHTBAR});
-      T.alle.hidden=folgen.length<=SICHTBAR;
-      T.alle.addEventListener('click',function(){var erste=T.folgen.querySelector('li[hidden]');Array.from(T.folgen.children).forEach(function(li){li.hidden=false});T.alle.hidden=true;if(erste)erste.firstChild.focus()});
+      T.folgentitel.textContent='Folgen ('+folgen.length+')';
       T.start.addEventListener('click',umschalten);
       T.zurueck.addEventListener('click',function(){springen(stelle()-15)});
       T.vor.addEventListener('click',function(){springen(stelle()+30)});
