@@ -521,6 +521,18 @@
   "Zwischenruf - Der politikwissenschaftliche Podcast rund ums Parlament": {
    "feed": "https://zwischenruf.podigee.io/feed/mp3",
    "status": "ok"
+  },
+  "(R)ECHT INTERESSANT!": {
+   "feed": "https://bundesrechtsanwaltskammer.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "Irgendwas mit Politik - Der Dresdner Podcast": {
+   "feed": "https://nengemaier.de/feed/podcast/",
+   "status": "ok"
+  },
+  "Hallo Pforzheim": {
+   "feed": "https://letscast.fm/podcasts/hallo-pforzheim-6ee2c6f7/feed",
+   "status": "ok"
   }
  }
 }
