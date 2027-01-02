@@ -533,6 +533,217 @@
   "Hallo Pforzheim": {
    "feed": "https://letscast.fm/podcasts/hallo-pforzheim-6ee2c6f7/feed",
    "status": "ok"
+  },
+  "HENNgehört! Der Hennigsdorf Podcast": {
+   "feed": "https://95nede.podcaster.de/henngehoert-der-hennigsdorf-podcast.rss",
+   "status": "ok"
+  },
+  "Wasser marsch! - Feuerwehr-Podcast": {
+   "feed": "https://wasser-marsch.podigee.io/feed/mp3",
+   "status": "ok"
+  },
+  "Aus Politik und Zeitgeschichte (APuZ)": {
+   "feed": "https://www.bpb.de/rss-feed/342466.rss",
+   "status": "ok"
+  },
+  "Die Akte Tulpenfeld. Ein Podcast der Bundesnetzagentur.": {
+   "feed": "https://bnetza.podcaster.de/akte-tulpenfeld.rss",
+   "status": "ok"
+  },
+  "Stadtrat Aktuell": {
+   "feed": "https://www.bruecke-regensburg.com/feed/podcast/",
+   "status": "ok"
+  },
+  "Grünfunk Düsseldorf": {
+   "feed": "https://kxsqvm.podcaster.de/gruenfunk-duesseldorf.rss",
+   "status": "ok"
+  },
+  "Radio Cölbe": {
+   "feed": "https://anchor.fm/s/28fd5818/podcast/rss",
+   "status": "ok"
+  },
+  "Stadt Klagenfurt Podcast": {
+   "feed": "https://letscast.fm/podcasts/stadt-klagenfurt-podcast-612a2ec5/feed",
+   "status": "ok"
+  },
+  "Augsburg Digital": {
+   "feed": "https://augsburg-digital.podcaster.de/augsburg-digital.rss",
+   "status": "ok"
+  },
+  "Lobbyland. Demokratie statt Ausverkauf!": {
+   "feed": "https://lobbyland.podigee.io/feed/mp3",
+   "status": "fehler",
+   "grund": "HTTP 404",
+   "fehler": [
+    {
+     "datum": "2027-01-02",
+     "grund": "HTTP 404"
+    }
+   ]
+  },
+  "Zukunft nachgefragt-Ein Interviewpodcast": {
+   "feed": "https://rss.buzzsprout.com/1223987.rss",
+   "status": "ok"
+  },
+  "Datenfreiheit!": {
+   "feed": "https://www.baden-wuerttemberg.datenschutz.de/feed/podcast/",
+   "status": "ok"
+  },
+  "Hergehört": {
+   "feed": "https://vdg3vg.podcaster.de/hergehoert.rss",
+   "status": "ok"
+  },
+  "Lage der Fraktion": {
+   "feed": "https://www.spdfraktion.de/node/4978328/podcast",
+   "status": "unklar",
+   "grund": "nicht abrufbar"
+  },
+  "Zwei Lehrer - Ein Thema": {
+   "feed": "https://letscast.fm/podcasts/zwei-lehrer-ein-thema-6b866098/feed",
+   "status": "fehler",
+   "grund": "HTTP 404",
+   "fehler": [
+    {
+     "datum": "2027-01-02",
+     "grund": "HTTP 404"
+    }
+   ],
+   "archiviert": "2027-01-02"
+  },
+  "Schere, Stein, Politik": {
+   "feed": "https://www.bpb.de/rss-feed/315710.rss",
+   "status": "ok"
+  },
+  "Grundsatz": {
+   "feed": "https://feeds.simplecast.com/poZzpPYy",
+   "status": "fehler",
+   "grund": "HTTP 404",
+   "fehler": [
+    {
+     "datum": "2027-01-02",
+     "grund": "HTTP 404"
+    }
+   ],
+   "archiviert": "2027-01-02"
+  },
+  "legalnerd podcast": {
+   "feed": "https://anchor.fm/s/e6ae7ba8/podcast/rss",
+   "status": "ok"
+  },
+  "Statistisch gesehen": {
+   "feed": "https://anchor.fm/s/119c11f14/podcast/rss",
+   "status": "ok"
+  },
+  "/var/log/podcast": {
+   "feed": "https://blog.lukas-schieren.de/feed/mp3/index.xml",
+   "status": "ok"
+  },
+  "Auf 'nen Pod-Kaffee mit Dr. Hartmut Schubert": {
+   "feed": "https://finanzen-thueringen.podcaster.de/auf-nen-pod-kaffee-mit-dr-hartmut-schubert.rss",
+   "status": "fehler",
+   "grund": "HTTP 404",
+   "fehler": [
+    {
+     "datum": "2027-01-02",
+     "grund": "HTTP 404"
+    }
+   ],
+   "archiviert": "2027-01-02"
+  },
+  "Schulsprecher": {
+   "feed": "https://schulsprecher-podcast.de/feed/mp3/",
+   "status": "ok"
+  },
+  "HSS Podcast - Black Box Berlin": {
+   "feed": "https://uqmazi.podcaster.de/HSSPodcast-BlackBoxBerlin.rss",
+   "status": "ok"
+  },
+  "Staatslexikon online": {
+   "feed": "https://stl-online.podcaster.de/staatslexikon-online.rss",
+   "status": "fehler",
+   "grund": "HTTP 404",
+   "fehler": [
+    {
+     "datum": "2027-01-02",
+     "grund": "HTTP 404"
+    }
+   ],
+   "archiviert": "2027-01-02"
+  },
+  "Polyspektiven - Methoden und Erfahrungen aus der politischen Bildung": {
+   "feed": "https://8qg4wm.podcaster.de/polyspektiven.rss",
+   "status": "ok"
+  },
+  "Funkspruch an alle": {
+   "feed": "https://media.rss.com/funkspruchanalle/feed.xml",
+   "status": "ok"
+  },
+  "28,2%": {
+   "feed": "https://am.pirateradio.social/api/v1/channels/28Komma2Prozent/rss",
+   "status": "unklar",
+   "grund": "nicht abrufbar"
+  },
+  "Pickpod - (k)ein Bundeswehrpodcast": {
+   "feed": "https://anchor.fm/s/8ea06cdc/podcast/rss",
+   "status": "ok"
+  },
+  "Digitaler Anstoß – Der Podcast für die Digitale Gesellschaft": {
+   "feed": "https://podcasts.initiatived21.de/digitaler-anstoss/feed.xml",
+   "status": "ok"
+  },
+  "Die Jagd - Die geheimen Chats der AfD-Bundestagsfraktion": {
+   "feed": "https://www1.wdr.de/mediathek/audio/wdr5/wdr5-tiefenblick/die-jagd/die-jagd-106.podcast",
+   "status": "unklar",
+   "grund": "nicht abrufbar"
+  },
+  "Rohrpost auf die Ohren - Der Podcast mit dem CIO des Bundes": {
+   "feed": "https://rohrpostaufdieohren.podigee.io/feed/mp3",
+   "status": "fehler",
+   "grund": "HTTP 404",
+   "fehler": [
+    {
+     "datum": "2027-01-02",
+     "grund": "HTTP 404"
+    }
+   ],
+   "archiviert": "2027-01-02"
+  },
+  "Dobbelste.in - Der Podcast": {
+   "feed": "https://www.dobbelste.in/feed/mp3/",
+   "status": "unklar",
+   "grund": "nicht abrufbar"
+  },
+  "Sicher: Ganz Treptow-Köpenick": {
+   "feed": "https://www.spd-treptow-koepenick.de/feed/podcast/sicher-ganz-treptow-koepenick/",
+   "status": "fehler",
+   "grund": "HTTP 404",
+   "fehler": [
+    {
+     "datum": "2027-01-02",
+     "grund": "HTTP 404"
+    }
+   ],
+   "archiviert": "2027-01-02"
+  },
+  "Stadt Shift - Die Verwaltung der Zukunft": {
+   "feed": "https://feeds.soundcloud.com/users/soundcloud:users:776423113/sounds.rss",
+   "status": "ok"
+  },
+  "Quasselstrippe": {
+   "feed": "https://anchor.fm/s/24ac9b34/podcast/rss",
+   "status": "ok"
+  },
+  "Dienstzeitende - Erfolgreich nach der Bundeswehr": {
+   "feed": "https://rss.libsyn.com/shows/108340/destinations/588965.xml",
+   "status": "ok"
+  },
+  "Wer nicht fragt, bleibt dumm | Frag den Staat": {
+   "feed": "https://detektor.fm/feeds/frag-den-staat",
+   "status": "ok"
+  },
+  "Deine Stadt - Politik vor der eigenen Haustür.": {
+   "feed": "https://deinestadt.podigee.io/feed/mp3",
+   "status": "ok"
   }
  }
 }
